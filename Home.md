@@ -9,29 +9,46 @@ The purpose of this site is to provide a resource for students and instructors p
 
 ###  Wednesday, August 19
 * Lecture: Introduction to the course, what is computational genomics, and why learn Linux?
-* Lab: Get on ACF
+* Lab: 
+  * Attendance
+  * Register for the ACF and get a shell on your laptop
 
 ###  Monday, August 24
 * Lecture: Computers and high-performance computing
-* Lab: Shell I, Navigating the ACF file system
+* Lab: Shell I
+  * Log onto the ACF and transfer data
+  * Lessons 1-3 of Introducing the Shell from Software Carpentry
+    * Introducing the Shell
+    * Navigating Files and Directories
+    * Working With Files and Directories
 
 ###  Wednesday, August 26
 * Lecture: Managing data and projects for reproducibility 
-* Lab: Shell II
+* Lab: Shell II 
+  * Continuing Lessons from SWC
+    * Working with Files and Directories
+    * Pipes and Filters
+  * Permissions
 * A1 assigned
 
 ###  Monday, August 31
 * Lecture: Databases for Genomic Data
-* Lab: BLAST
-
-###  Wednesday, September 2
-* Shell III
+* Lab: Shell III
+  * SWC - Loops
 * Survey 1
 * A2 assigned
 * A1 due
 
+###  Wednesday, September 2
+* Lecture: Introduction to Sequence Alignment, Fasta format
+* Lab: 
+  * BLAST
+
 ###  Monday, September 7
-* Shell IV
+* Lecture: High throughput sequencing
+* Lab: Shell IV
+  * SWC - Shell Scripts
+  * BLAST Shell Script example
 
 ###  Wednesday, September 9
 * DNA I
