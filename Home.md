@@ -7,10 +7,10 @@ The purpose of this site is to provide a resource for students and instructors p
 
 ## Course Materials
 
-1.  Wednesday, August 19
+### Wednesday, August 19
 * Intro/Get on ACF
 
-2.  Monday, August 24
+### Monday, August 24
 * Shell I
 
 3.  Wednesday, August 26
