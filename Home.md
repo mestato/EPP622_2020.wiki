@@ -8,17 +8,21 @@ The purpose of this site is to provide a resource for students and instructors p
 ## Course Materials
 
 ###  Wednesday, August 19
-* Intro/Get on ACF
+* Lecture: Introduction to the course, what is computational genomics, and why learn Linux?
+* Lab: Get on ACF
 
 ###  Monday, August 24
-* Shell I
+* Lecture: Computers and high-performance computing
+* Lab: Shell I, Navigating the ACF file system
 
 ###  Wednesday, August 26
-* Shell II
+* Lecture: Managing data and projects for reproducibility 
+* Lab: Shell II
 * A1 assigned
 
 ###  Monday, August 31
-* BLAST
+* Lecture: Databases for Genomic Data
+* Lab: BLAST
 
 ###  Wednesday, September 2
 * Shell III
