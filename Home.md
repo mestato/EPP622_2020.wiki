@@ -10,10 +10,11 @@ The purpose of this site is to provide a resource for students and instructors p
 ## Course Materials
 
 ###  Wednesday, August 19
-* Lecture: Introduction to the course, what is computational genomics, and why learn Linux?
+* Video: [Syllabus Overview and how this course will work]()
+* Video: [Introduction to the course, what is computational genomics, and why learn Linux?]()
 * Lab: 
   * Attendance
-  * Register for the ACF and get a shell on your laptop
+  * [[Register for the ACF and get a shell on your laptop]]
 
 ###  Monday, August 24
 * Lecture: Computers and high-performance computing
