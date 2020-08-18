@@ -5,6 +5,8 @@ The purpose of this site is to provide a resource for students and instructors p
 
 [Syllabus Version 1](https://drive.google.com/file/d/1aOrwNMUzNSvUJ_DqvSOGpaoxUPnbLH0m/view?usp=sharing)
 
+[Additional information about absences due to COVID-19](https://provost.utk.edu/wp-content/uploads/sites/10/2020/08/attendance_considerations_due_to_COVID-19.pdf)
+
 ## Course Materials
 
 ###  Wednesday, August 19
