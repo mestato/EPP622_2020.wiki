@@ -14,6 +14,7 @@ The purpose of this site is to provide a resource for students and instructors p
 * Video: [Introduction to the course, what is computational genomics, and why learn Linux?]()
 * Lab: 
   * Attendance
+  * Slack is super awesome
   * [[Register for the ACF and get a shell on your laptop]]
 
 ###  Monday, August 24
