@@ -10,7 +10,7 @@ The purpose of this site is to provide a resource for students and instructors p
 ## Course Materials
 
 ###  Wednesday, August 19
-* Video: [Syllabus Overview and how this course will work]()
+* Video: [Syllabus Overview and how this course will work](https://utk.instructuremedia.com/embed/5d001a27-31ba-4e43-9274-9eec79691267)
 * Video: [Introduction to the course, what is computational genomics, and why learn Linux?]()
 * Lab: 
   * Attendance
