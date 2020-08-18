@@ -17,7 +17,8 @@ The purpose of this site is to provide a resource for students and instructors p
   * Slack is super awesome
   * [[Register for the ACF and get a shell on your laptop]]
 * Readings:
-      * [So you want to be a computational biologist? By Nick Loman & Mick Watson](http://www.nature.com/nbt/journal/v31/n11/full/nbt.2740.html)
+  * [So you want to be a computational biologist?](http://www.nature.com/nbt/journal/v31/n11/full/nbt.2740.html) Loman and Watson, 2013
+  * [A brief history of bioinformatics](https://academic.oup.com/bib/article-abstract/20/6/1981/5066445) Gauthier et al 2019
 
 ###  Monday, August 24
 * Lecture: Computers and high-performance computing
