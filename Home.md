@@ -17,7 +17,8 @@ The purpose of this site is to provide a resource for students and instructors p
   * Introduce Beant Kapoor, our TA
   * Attendance
   * Slack is super awesome
-  * [[Register for the ACF and get a shell on your laptop]]
+  * Instructions: [[Register for the ACF and get a shell on your laptop]]
+    * [Video of lab session](https://utk.instructuremedia.com/embed/a192110d-2816-4ef9-8290-da7f9994d966)
 * Readings:
   * [So you want to be a computational biologist?](http://www.nature.com/nbt/journal/v31/n11/full/nbt.2740.html) Loman and Watson, 2013
   * [A brief history of bioinformatics](https://academic.oup.com/bib/article-abstract/20/6/1981/5066445) Gauthier et al 2019
