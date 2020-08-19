@@ -11,7 +11,9 @@ The purpose of this site is to provide a resource for students and instructors p
 
 ###  Wednesday, August 19
 * Video: [Syllabus Overview and how this course will work](https://utk.instructuremedia.com/embed/5d001a27-31ba-4e43-9274-9eec79691267)
-* Video: [Introduction to the course, what is computational genomics, and why learn Linux?](https://utk.instructuremedia.com/embed/39d8c779-e29c-4dd9-afac-ad1642677d2d)
+* Video: [Introduction to the course, what is computational genomics, and why learn Linux?]
+(https://utk.instructuremedia.com/embed/39d8c779-e29c-4dd9-afac-ad1642677d2d)
+  * [Slides](https://drive.google.com/file/d/1FeDPoqQZtXwetRgQvJ9qh3IulSxw_TOy/view?usp=sharing)
 * Lab: 
   * Attendance
   * Slack is super awesome
