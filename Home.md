@@ -14,6 +14,7 @@ The purpose of this site is to provide a resource for students and instructors p
 * Video: [Introduction to the course, what is computational genomics, and why learn Linux?](https://utk.instructuremedia.com/embed/39d8c779-e29c-4dd9-afac-ad1642677d2d)
   * [Slides](https://drive.google.com/file/d/1FeDPoqQZtXwetRgQvJ9qh3IulSxw_TOy/view?usp=sharing)
 * Lab: 
+  * Introduce Beant Kapoor, our TA
   * Attendance
   * Slack is super awesome
   * [[Register for the ACF and get a shell on your laptop]]
