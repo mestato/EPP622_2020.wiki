@@ -1,5 +1,5 @@
 ## Getting on the ACF
-1. [Request an ACF account](https://portal.nics.tennessee.edu/dd_accounts/user_choice/)
+1. [Request an ACF account](https://portal.acf.tennessee.edu/accounts/request)
 2. Request to be added to ACF-UTK0138 (This should be in a dropdown somewhere)
 3. Await some notification of approval (likely an email)
 
