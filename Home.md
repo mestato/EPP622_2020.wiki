@@ -26,10 +26,12 @@ The purpose of this site is to provide a resource for students and instructors p
 ###  Monday, August 24
 * Lecture: Video: [Computers and high-performance computing](https://utk.instructuremedia.com/embed/d6c6b5a6-31fb-4db4-befa-d734ce2d20a6)
   * [Slides](https://drive.google.com/file/d/1Xn02sblpInD6eCjyBRqE5Aq-OAPOGQ7Y/view?usp=sharing) 
-* Lab: [[Shell I]] - Lessons 1-3 of Introducing the Shell from Software Carpentry
-    * Introducing the Shell
-    * Navigating Files and Directories
-    * Working With Files and Directories
+* Lab: Shell I
+  * Log onto the ACF and get folders set up
+  * Lessons 1-3 of [Introducing the Shell from Software Carpentry](http://swcarpentry.github.io/shell-novice/)
+    * [Introducing the Shell](http://swcarpentry.github.io/shell-novice/01-intro/index.html)
+    * [Navigating Files and Directories](http://swcarpentry.github.io/shell-novice/02-filedir/index.html)
+    * [Working With Files and Directories](http://swcarpentry.github.io/shell-novice/03-create/index.html)
 
 ###  Wednesday, August 26
 * Lecture: Managing data and projects for reproducibility 
