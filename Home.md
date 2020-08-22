@@ -9,7 +9,7 @@ The purpose of this site is to provide a resource for students and instructors p
 
 ## Course Materials
 
-###  Wednesday, August 19
+###  Wednesday, August 19 - Day 1
 * Video: [Syllabus Overview and how this course will work](https://utk.instructuremedia.com/embed/5d001a27-31ba-4e43-9274-9eec79691267)
 * Video: [Introduction to the course, what is computational genomics, and why learn Linux?](https://utk.instructuremedia.com/embed/39d8c779-e29c-4dd9-afac-ad1642677d2d)
   * [Slides](https://drive.google.com/file/d/1FeDPoqQZtXwetRgQvJ9qh3IulSxw_TOy/view?usp=sharing)
@@ -23,7 +23,7 @@ The purpose of this site is to provide a resource for students and instructors p
   * [So you want to be a computational biologist?](http://www.nature.com/nbt/journal/v31/n11/full/nbt.2740.html) Loman and Watson, 2013
   * [A brief history of bioinformatics](https://academic.oup.com/bib/article-abstract/20/6/1981/5066445) Gauthier et al 2019
 
-###  Monday, August 24
+###  Monday, August 24 - Day 2
 * Lecture: Video: [Computers and high-performance computing](https://utk.instructuremedia.com/embed/d6c6b5a6-31fb-4db4-befa-d734ce2d20a6)
   * [Slides](https://drive.google.com/file/d/1Xn02sblpInD6eCjyBRqE5Aq-OAPOGQ7Y/view?usp=sharing) 
 * Lab: Shell I
@@ -33,8 +33,8 @@ The purpose of this site is to provide a resource for students and instructors p
     * [Navigating Files and Directories](http://swcarpentry.github.io/shell-novice/02-filedir/index.html)
     * [Working With Files and Directories](http://swcarpentry.github.io/shell-novice/03-create/index.html)
 
-###  Wednesday, August 26
-* Lecture: Video: [Managing data and projects for reproducibility]()
+###  Wednesday, August 26 - Day 3
+* Lecture: Video: [Managing data and projects for reproducibility](https://utk.instructuremedia.com/embed/16b37ac2-f0ad-469b-a761-59670276d20e)
   * [Slides](https://drive.google.com/file/d/18VFfsOAclXvyh2kX33bsybZAX23ovM8d/view?usp=sharing)
 * Lab: Shell II 
   * Continuing Lessons from SWC
