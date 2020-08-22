@@ -26,9 +26,7 @@ The purpose of this site is to provide a resource for students and instructors p
 ###  Monday, August 24
 * Lecture: Video: [Computers and high-performance computing](https://utk.instructuremedia.com/embed/d6c6b5a6-31fb-4db4-befa-d734ce2d20a6)
   * [Slides](https://drive.google.com/file/d/1Xn02sblpInD6eCjyBRqE5Aq-OAPOGQ7Y/view?usp=sharing) 
-* Lab: Shell I
-  * Log onto the ACF and transfer data
-  * Lessons 1-3 of Introducing the Shell from Software Carpentry
+* Lab: [[Shell I]] - Lessons 1-3 of Introducing the Shell from Software Carpentry
     * Introducing the Shell
     * Navigating Files and Directories
     * Working With Files and Directories
