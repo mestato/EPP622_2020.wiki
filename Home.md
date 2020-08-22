@@ -34,12 +34,13 @@ The purpose of this site is to provide a resource for students and instructors p
     * [Working With Files and Directories](http://swcarpentry.github.io/shell-novice/03-create/index.html)
 
 ###  Wednesday, August 26
-* Lecture: Managing data and projects for reproducibility 
+* Lecture: Video: [Managing data and projects for reproducibility]()
+  * [Slides](https://drive.google.com/file/d/18VFfsOAclXvyh2kX33bsybZAX23ovM8d/view?usp=sharing)
 * Lab: Shell II 
   * Continuing Lessons from SWC
-    * Working with Files and Directories
-    * Pipes and Filters
-  * Permissions
+    * [Working With Files and Directories](http://swcarpentry.github.io/shell-novice/03-create/index.html)
+    * [Pipes and Filters](http://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)
+  * [[Permissions]]
 * A1 assigned
 
 ###  Monday, August 31
