@@ -42,6 +42,10 @@ The purpose of this site is to provide a resource for students and instructors p
     * [Pipes and Filters](http://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)
   * [[Permissions]]
 * A1 assigned
+* Readings:
+  * [Ten Simple Rules for Digital Data Storage](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005097) Hart et al. 2016
+  * [A Quick Guide to Organizing Computational Biology Projects](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000424) Noble 2009
+
 
 ###  Monday, August 31
 * Lecture: Databases for Genomic Data
