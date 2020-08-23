@@ -59,10 +59,21 @@ hostname
 You should get something like acf-bc008
 
 
-Now we need to get the data for our lesson
+Now we need to get the data for our lesson. We're going to use two new commands:
+* wget = web get, i.e. download a file over the internet using its web address
+* unzip = unzip a zipped file
+
 ```
 wget http://swcarpentry.github.io/shell-novice/data/data-shell.zip
 ```
 
+Check to make sure it is there:
+```
+ls
+```
 
+And lets decompress it:
+```
+unzip data-shell.zip
+```
 
