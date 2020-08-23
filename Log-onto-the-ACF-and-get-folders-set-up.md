@@ -11,7 +11,7 @@ whoami
 
 Find out what computer you are on:
 ```
-uname -a
+hostname
 ```
 
 The computer name should have the word "login" on it, for example "acf-login6"
@@ -34,7 +34,7 @@ qsub -I -A ACF-UTK0138 -q debug -l walltime=1:00:00,nodes=1:ppn=1,naccesspolicy=
 
 Now we should be on a different computer. Lets test that by checking what computer we are on:
 ```
-uname -a
+hostname
 ```
 You should get something like acf-bc008
 
