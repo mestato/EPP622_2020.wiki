@@ -1,22 +1,42 @@
-First, open your terminal program. Next log into the ACF with this command (substituting your own username)
+## Commands to learn
+
+pwd = print working directory
+
+ls = list the contents of this location (ie folder)
+
+hostname = what is the name of the computer that I am talking to
+
+## Instructions
+First, open your terminal program. Where are you on your computer?
+```
+pwd
+```
+
+What is in this location?
+```
+ls
+```
+
+What is the name of your computer?
+```
+hostname
+```
+
+
+Next log into the ACF with this command (substituting your own username)
 
 ```
 ssh yourusername@duo.acf.tennessee.edu
 ```
 
-Lets learn a few commands right now! First find out who you are:
-```
-whoami
-```
-
-Find out what computer you are on:
+Lets try some commands. Find out what computer you are on:
 ```
 hostname
 ```
 
 The computer name should have the word "login" on it, for example "acf-login6"
 
-Find out where you are:
+Find out where you are in the filesystem:
 ```
 pwd
 ```
