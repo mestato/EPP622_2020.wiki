@@ -28,6 +28,7 @@ The purpose of this site is to provide a resource for students and instructors p
   * [Slides](https://drive.google.com/file/d/1Xn02sblpInD6eCjyBRqE5Aq-OAPOGQ7Y/view?usp=sharing) 
 * Lab: Shell I
   * [[Log onto the ACF and get folders set up]]
+  * [Visuals of ACF filesystem and paths](https://drive.google.com/file/d/1ER4lQam4qmDC9BR4jL_O7ccoUkPiJiYH/view?usp=sharing)
   * Lessons 1-3 of [Introducing the Shell from Software Carpentry](http://swcarpentry.github.io/shell-novice/)
     * [Introducing the Shell](http://swcarpentry.github.io/shell-novice/01-intro/index.html)
     * [Navigating Files and Directories](http://swcarpentry.github.io/shell-novice/02-filedir/index.html)
