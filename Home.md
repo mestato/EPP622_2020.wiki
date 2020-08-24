@@ -33,6 +33,7 @@ The purpose of this site is to provide a resource for students and instructors p
     * [Introducing the Shell](http://swcarpentry.github.io/shell-novice/01-intro/index.html)
     * [Navigating Files and Directories](http://swcarpentry.github.io/shell-novice/02-filedir/index.html)
     * [Working With Files and Directories](http://swcarpentry.github.io/shell-novice/03-create/index.html)
+  * [Video of lab session](https://utk.instructuremedia.com/embed/773453d5-258a-4231-94f4-de717bb2cc5e)
 
 ###  Wednesday, August 26 - Day 3
 * Lecture: Video: [Managing data and projects for reproducibility](https://utk.instructuremedia.com/embed/16b37ac2-f0ad-469b-a761-59670276d20e)
