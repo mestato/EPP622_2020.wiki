@@ -58,7 +58,9 @@ We are going to request access to a computer other than the login node:
 qsub -I -A ACF-UTK0138 -q debug -l walltime=1:00:00,nodes=1:ppn=1,naccesspolicy=singleaccount
 ```
 
-Now we should be on a different computer. Lets test that by checking what computer we are on:
+_If you are not part of the project yet, skip the above qsub step._
+
+Now we should be on a different computer. Let's test that by checking what computer we are on:
 ```
 hostname
 ```
