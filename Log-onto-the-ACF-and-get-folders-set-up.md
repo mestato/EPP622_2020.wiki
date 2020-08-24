@@ -6,8 +6,14 @@ ls = list the contents of this location (ie folder)
 
 hostname = what is the name of the computer that I am talking to
 
+
+
 ## Instructions
-First, open your terminal program. Where are you on your computer?
+
+First, open your terminal program. You will see a **prompt**. This is usually a `$` and indicates that the shell is waiting for input.
+
+
+Where are you on your computer?
 ```
 pwd
 ```
