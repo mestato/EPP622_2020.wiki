@@ -75,6 +75,7 @@ The purpose of this site is to provide a resource for students and instructors p
 
 ###  Monday, September 14
 * DNA II
+* [[Batch Jobs on the ACF]]
 
 ###  Wednesday, September 16
 * DNA III
