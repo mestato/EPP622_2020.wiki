@@ -49,6 +49,7 @@ qsub -I -A ACF-UTK0138 -q debug -l walltime=1:00:00,nodes=1:ppn=1,naccesspolicy=
 * Lecture: Video: [Managing data and projects for reproducibility](https://utk.instructuremedia.com/embed/16b37ac2-f0ad-469b-a761-59670276d20e)
   * [Slides](https://drive.google.com/file/d/18VFfsOAclXvyh2kX33bsybZAX23ovM8d/view?usp=sharing)
 * Lab: Shell II 
+  * [Reviewing relative and absolute paths](https://drive.google.com/file/d/15mJLR22nTMVjTG-VSXUsyG0cpRTwpt3F/view?usp=sharing)
   * Continuing Lessons from SWC
     * [Working With Files and Directories](http://swcarpentry.github.io/shell-novice/03-create/index.html)
     * [Pipes and Filters](http://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)
