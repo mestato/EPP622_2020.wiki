@@ -7,6 +7,17 @@ The purpose of this site is to provide a resource for students and instructors p
 
 [Additional information about absences due to COVID-19](https://provost.utk.edu/wp-content/uploads/sites/10/2020/08/attendance_considerations_due_to_COVID-19.pdf)
 
+## Quick commands for the ACF
+
+Log in
+``` 
+ssh username@duo.acf.tennessee.edu
+```
+Get an interactive node
+```
+qsub -I -A ACF-UTK0138 -q debug -l walltime=1:00:00,nodes=1:ppn=1,naccesspolicy=singleaccount
+```
+
 ## Course Materials
 
 ###  Wednesday, August 19 - Day 1
