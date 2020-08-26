@@ -53,7 +53,7 @@ qsub -I -A ACF-UTK0138 -q debug -l walltime=1:00:00,nodes=1:ppn=1,naccesspolicy=
   * Continuing Lessons from SWC
     * [Working With Files and Directories](http://swcarpentry.github.io/shell-novice/03-create/index.html)
     * [Pipes and Filters](http://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)
-* A1 assigned
+* A1 assigned - Find on Canvas under "Quizzes". **Due in 1 week!**
 * Readings:
   * [Ten Simple Rules for Digital Data Storage](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005097) Hart et al. 2016
   * [A Quick Guide to Organizing Computational Biology Projects](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000424) Noble 2009
