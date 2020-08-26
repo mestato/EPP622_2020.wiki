@@ -25,7 +25,7 @@ Day 2
 * ? (wildcard)
 * wc (word count)
   * wc -l
-* > (redirect)
+* \> (redirect)
 * sort (sort)
   * sort -n
 * head (see the first few lines of a file)
