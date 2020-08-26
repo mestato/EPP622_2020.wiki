@@ -42,7 +42,6 @@ The purpose of this site is to provide a resource for students and instructors p
   * Continuing Lessons from SWC
     * [Working With Files and Directories](http://swcarpentry.github.io/shell-novice/03-create/index.html)
     * [Pipes and Filters](http://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)
-  * [[Permissions]]
 * A1 assigned
 * Readings:
   * [Ten Simple Rules for Digital Data Storage](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005097) Hart et al. 2016
@@ -60,6 +59,7 @@ The purpose of this site is to provide a resource for students and instructors p
 ###  Wednesday, September 2
 * Lecture: Introduction to Sequence Alignment, Fasta format
 * Lab: 
+  * [[Permissions]]
   * BLAST
 
 ###  Monday, September 7
