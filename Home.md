@@ -43,7 +43,6 @@ qsub -I -A ACF-UTK0138 -q debug -l walltime=1:00:00,nodes=1:ppn=1,naccesspolicy=
   * Lessons 1-3 of [Introducing the Shell from Software Carpentry](http://swcarpentry.github.io/shell-novice/)
     * [Introducing the Shell](http://swcarpentry.github.io/shell-novice/01-intro/index.html)
     * [Navigating Files and Directories](http://swcarpentry.github.io/shell-novice/02-filedir/index.html)
-    * [Working With Files and Directories](http://swcarpentry.github.io/shell-novice/03-create/index.html)
   * [Video of lab session](https://utk.instructuremedia.com/embed/773453d5-258a-4231-94f4-de717bb2cc5e)
 
 ###  Wednesday, August 26 - Day 3
