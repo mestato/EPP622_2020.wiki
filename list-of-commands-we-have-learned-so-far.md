@@ -21,7 +21,7 @@ Day 2
 * mv  (move - to rename and/or relocate a file or folder)
 * cp (copy)
   * cp -r
-* \*. (wildcard)
+* \* (wildcard)
 * ? (wildcard)
 * wc (word count)
   * wc -l
