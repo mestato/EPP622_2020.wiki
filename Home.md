@@ -64,14 +64,15 @@ qsub -I -A ACF-UTK0138 -q debug -l walltime=1:00:00,nodes=1:ppn=1,naccesspolicy=
 * Lab: Shell III
   * SWC - Loops
 * Survey 1
-* A2 assigned
-* A1 due
+
 
 ###  Wednesday, September 2
 * Lecture: Introduction to Sequence Alignment, Fasta format
 * Lab: 
   * [[Permissions]]
   * BLAST
+* A2 assigned
+* A1 due
 
 ###  Monday, September 7
 * Lecture: High throughput sequencing
