@@ -63,12 +63,15 @@ qsub -I -A ACF-UTK0138 -q debug -l walltime=1:00:00,nodes=1:ppn=1,naccesspolicy=
 
 
 ###  Monday, August 31
-* Lecture: Databases for Genomic Data
+* Lecture: [FAIR Principles and Databases for Genomic Data]()
+  * [Slides](https://drive.google.com/file/d/1om2DBC8i0qLOIjLPQCqOvf2QOeZBtRvL/view?usp=sharing)
+  * [Cute gif of how it feels to have too much data (or a lab with too many tennis balls) mentioned in the lecture](https://i.pinimg.com/originals/dd/c6/e6/ddc6e6d3025cd006c7e93f121f89a9bd.gif)
 * Lab: Shell III
   * Finish Up - SWC [Pipes and Filters](http://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)
   * SWC - [Loops](http://swcarpentry.github.io/shell-novice/05-loop/index.html)
 * Survey 1 - https://forms.gle/4ZnegTQXNL6KkccR7
-
+* Reading:
+  * [The FAIR Guiding Principles for scientific data management and stewardship](https://www.nature.com/articles/sdata201618%22) Wilkinson et al 2016
 
 ###  Wednesday, September 2
 * Lecture: Introduction to Sequence Alignment, Fasta format
