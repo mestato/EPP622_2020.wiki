@@ -65,8 +65,9 @@ qsub -I -A ACF-UTK0138 -q debug -l walltime=1:00:00,nodes=1:ppn=1,naccesspolicy=
 ###  Monday, August 31
 * Lecture: Databases for Genomic Data
 * Lab: Shell III
-  * SWC - Loops
-* Survey 1
+  * Finish Up - SWC [Pipes and Filters](http://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)
+  * SWC - [Loops](http://swcarpentry.github.io/shell-novice/05-loop/index.html)
+* Survey 1 - https://forms.gle/4ZnegTQXNL6KkccR7
 
 
 ###  Wednesday, September 2
