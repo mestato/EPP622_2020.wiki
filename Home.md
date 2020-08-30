@@ -62,7 +62,7 @@ qsub -I -A ACF-UTK0138 -q debug -l walltime=1:00:00,nodes=1:ppn=1,naccesspolicy=
 * [[list of commands we have learned so far]]
 
 
-###  Monday, August 31
+###  Monday, August 31 - Day 4
 * Lecture: [FAIR Principles and Databases for Genomic Data](https://utk.instructuremedia.com/embed/4c167cd8-2c61-48b7-8a05-9e8a07060633)
   * [Slides](https://drive.google.com/file/d/1om2DBC8i0qLOIjLPQCqOvf2QOeZBtRvL/view?usp=sharing)
   * [Cute gif of how it feels to have too much data (or a lab with too many tennis balls) mentioned in the lecture](https://i.pinimg.com/originals/dd/c6/e6/ddc6e6d3025cd006c7e93f121f89a9bd.gif)
@@ -73,8 +73,10 @@ qsub -I -A ACF-UTK0138 -q debug -l walltime=1:00:00,nodes=1:ppn=1,naccesspolicy=
 * Reading:
   * [The FAIR Guiding Principles for scientific data management and stewardship](https://www.nature.com/articles/sdata201618%22) Wilkinson et al 2016
 
-###  Wednesday, September 2
-* Lecture: Introduction to Sequence Alignment, Fasta format
+###  Wednesday, September 2 - Day 5
+* Lecture: [Introduction to Sequence Alignment, Fasta format]()
+  * [Slides]()
+
 * Lab: 
   * [[Permissions]]
   * BLAST
