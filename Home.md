@@ -80,6 +80,7 @@ qsub -I -A ACF-UTK0138 -q debug -l walltime=1:00:00,nodes=1:ppn=1,naccesspolicy=
 * Lab: 
   * [[Permissions and setting up your project directory on ACF]]
   * [[BLAST]]
+  * [Fasta file format](https://github.com/mestato/EPP622_2020/blob/master/EPP622_Day5_FastaFormat.pdf)
 * A2 assigned
 * A1 due
 
