@@ -74,7 +74,7 @@ qsub -I -A ACF-UTK0138 -q debug -l walltime=1:00:00,nodes=1:ppn=1,naccesspolicy=
   * [The FAIR Guiding Principles for scientific data management and stewardship](https://www.nature.com/articles/sdata201618%22) Wilkinson et al 2016
 
 ###  Wednesday, September 2 - Day 5
-* Lecture: [Introduction to Sequence Alignment, Fasta format]()
+* Lecture: [Introduction to Sequence Alignment, Fasta format](https://utk.instructuremedia.com/embed/d71425ff-654f-47bd-b7d5-8cd1cda9e89e)
   * [Slides](https://drive.google.com/file/d/1G5273UATtk9Jx0JxPco2at67DKYxAyLP/view?usp=sharing)
   * [Video of Rob Edwards explaining a lot more about the algorithm behind BLAST](https://www.youtube.com/watch?v=g0nSH17psDc)
 * Lab: 
