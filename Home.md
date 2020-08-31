@@ -17,6 +17,10 @@ Get an interactive node
 ```
 qsub -I -A ACF-UTK0138 -q debug -l walltime=1:00:00,nodes=1:ppn=1,naccesspolicy=singleaccount
 ```
+Go to your folder in the course directory:
+```
+/lustre/haven/proj/UTK0138/yourusername
+```
 
 ## Course Materials
 
