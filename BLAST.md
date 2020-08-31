@@ -1,43 +1,13 @@
 BLAST
 ====
-BLAST is one of the most common bioinformatic tools out there, and many biology students learn to run BLAST for individual or small sets of sequences via a web interface: [you can find a quick overview of web BLAST here](http://www.bradfordcondon.com/2017/05/03/remoteBlast/). The most popular is probably [NCBI BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi). You can scale up your BLAST runs significantly on an HPC.  
+BLAST is one of the most common bioinformatic tools out there, and many biology students learn to run BLAST for individual or small sets of sequences via a web interface: [you can find a quick tutorial of web BLAST here](https://www.tigm.org/updated-blast-tutorial/). The most popular is probably [NCBI BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi). However, you can perform many more BLAST computations on an HPC.  
 
 
-## Log in and get a directory set up
+## Set Up
 
-Log into ACF login node
-~~~
-	ssh yourusername@duo.acf.tennessee.edu
-~~~
+If you haven't already, log into the ACF, request an interactive session with a computational node, navigate to your folder in the project directory.
 
-Change into our class project directory
 
-~~~
-        cd /lustre/haven/courses/EPP622-2018Fa	
-~~~
-
-Create your own personal folder
-
-~~~
-        mkdir yourusername
-~~~
-
-Look at the permissions
-~~~
-        ls -l
-~~~
-
-By default, others should not be able to write over anything in your folder. However, anyone will be able to see your work. If you want to change that, lets alter the permissions.
-~~~
-         chmod go-rwx yourusername
-~~~
-
-Seeing an "S"? What the heck is that? Explanation [here](https://unix.stackexchange.com/questions/27250/uppercase-s-in-permissions-of-a-folder).
-
-Okay, now before you download data, get into your own folder. 
-~~~ 
-         cd yourusername
-~~~
 
 ## Get Data
 
