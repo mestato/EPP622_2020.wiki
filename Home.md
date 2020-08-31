@@ -73,6 +73,7 @@ Go to your folder in the course directory:
 * Lab: Shell III
   * Finish Up - SWC [Pipes and Filters](http://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)
   * SWC - [Loops](http://swcarpentry.github.io/shell-novice/05-loop/index.html)
+  * [Video of lab session](https://utk.instructuremedia.com/embed/ce33334e-10af-4ed9-a25e-8c6abde98e72)
 * Survey 1 - https://forms.gle/4ZnegTQXNL6KkccR7
 * Reading:
   * [The FAIR Guiding Principles for scientific data management and stewardship](https://www.nature.com/articles/sdata201618%22) Wilkinson et al 2016
