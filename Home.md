@@ -87,6 +87,7 @@ Go to your folder in the course directory:
   * [[BLAST]]
   * [Fasta file format](https://github.com/mestato/EPP622_2020/blob/master/EPP622_Day5_FastaFormat.pdf)
   * If time, finish up SWC - [Loops](http://swcarpentry.github.io/shell-novice/05-loop/index.html)
+* Don't forget [the survey](https://forms.gle/4ZnegTQXNL6KkccR7)
 * A2 assigned
 * A1 due
 
