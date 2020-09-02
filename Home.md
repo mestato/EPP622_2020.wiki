@@ -86,6 +86,7 @@ Go to your folder in the course directory:
   * [[Permissions and setting up your project directory on ACF]]
   * [[BLAST]]
   * [Fasta file format](https://github.com/mestato/EPP622_2020/blob/master/EPP622_Day5_FastaFormat.pdf)
+  * If time, finish up SWC - [Loops](http://swcarpentry.github.io/shell-novice/05-loop/index.html)
 * A2 assigned
 * A1 due
 
