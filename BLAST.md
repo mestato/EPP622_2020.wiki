@@ -35,13 +35,13 @@ This is only part of the human and cow protein files. check out how big they are
 Now we can get an interactive session on a compute node.
 
 ~~~
-	qsub -I -A ACF-UTK0085 -q debug -l walltime=1:00:00,nodes=1
+	qsub -I -A ACF-UTK0138 -q debug -l walltime=1:00:00,nodes=1:ppn=1,naccesspolicy=singleaccount
 ~~~
 
 Change back to the directory with your blast files
 
 ~~~
-        cd /lustre/haven/courses/EPP622-2018Fa/yourusername
+        cd /lustre/haven/proj/UTK0138/yourusername/blast_examples
 ~~~
 
 ## Interactive session and load software
@@ -105,7 +105,7 @@ How many sequences are in each one?
 
 This grep command uses the c flag, which reports a count of lines with match to the pattern. In this case, the pattern is a regular expression, meaning match only lines that begin with a >.
 
-This is a bit too big, lets take a smaller set for practice. Lets take the first two sequences of the cow proteins, which we can see are on the first 6 lines
+This is a bit too big, let's take a smaller set for practice. Let's take the first two sequences of the cow proteins, which we can see are on the first 6 lines
 ~~~
 	head -n 16 cow.1.protein.faa > cow.small.faa
 ~~~	
@@ -127,7 +127,7 @@ Now we can run the blast job. We will use blastp, which is appropriate for prote
 
 Take a look at the results in nano. Note that there can be more than one match between the query and the same subject. These are referred to as high-scoring segment pairs (HSPs).
 
-Lets also take a look at the help pages. Unfortunately there are no man pages (those are usually reserved for shell commands, but some software authors will provide them as well), but there is a text help output
+Lets also take a look at the help pages. Unfortunately, there are no man pages (those are usually reserved for shell commands, but some software authors will provide them as well), but there is a text help output
 ~~~
 	blastp -help
 ~~~	
@@ -203,6 +203,8 @@ Lets run the blast again, but this time lets not have the comment lines, and let
 	-outfmt "6 std stitle" \
 	-max_target_seqs 1
 ~~~	
+
+I picked "max target seqs" for a reason! It's quite a misleading flag - it finds the number of target sequences but they may not be the best matches. [See this blog post for more details.](https://blastedbio.blogspot.com/2015/12/blast-max-target-sequences-bug.html).
 
 This is still very inefficient compared to what we can do. Lets imagine needing to BLAST 50,000 sequences against a database of 500,000 proteins (a surprisingly common task!). By the end of the semester, our goal is to be able to:
 * Write a short python script to split the 50,000 input sequences into a set of 100 files (each containing 500 sequences)
