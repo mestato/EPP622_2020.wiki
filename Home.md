@@ -96,7 +96,7 @@ Go to your folder in the course directory:
   * Learn about sequencing chemistries from the companies:
     * [Illumina video](https://www.youtube.com/watch?v=fCd6B5HRaZ8)
     * [PacBio video](https://www.youtube.com/watch?time_continue=173&v=v8p4ph2MAvI&feature=emb_logo)
-    * [Oxford Nanopore video]()
+    * [Oxford Nanopore video](https://nanoporetech.com/resource-centre/introduction-nanopore-sequencing)
   *
   *
   *
