@@ -93,6 +93,13 @@ Go to your folder in the course directory:
 
 ###  Monday, September 7
 * Lecture: High throughput sequencing
+  * Learn about sequencing chemistries from the companies:
+    * [Illumina video](https://www.youtube.com/watch?v=fCd6B5HRaZ8)
+    * [PacBio video](https://www.youtube.com/watch?time_continue=173&v=v8p4ph2MAvI&feature=emb_logo)
+    * [Oxford Nanopore video]()
+  *
+  *
+  *
 * Lab: Shell IV
   * Finish up SWC - [Loops](http://swcarpentry.github.io/shell-novice/05-loop/index.html)
   * SWC - [Shell Scripts](http://swcarpentry.github.io/shell-novice/06-script/index.html)
