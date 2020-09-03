@@ -58,7 +58,7 @@ Go to your folder in the course directory:
   * Continuing Lessons from SWC
     * [Working With Files and Directories](http://swcarpentry.github.io/shell-novice/03-create/index.html)
     * [Pipes and Filters](http://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)
-  [Video of lab session](https://utk.instructuremedia.com/embed/b65fb5f2-e8a9-4580-931f-f3f5084a9b96)
+    * [Video of lab session](https://utk.instructuremedia.com/embed/b65fb5f2-e8a9-4580-931f-f3f5084a9b96)
 * A1 assigned - Find on Canvas under "Quizzes". **Due in 1 week!**
 * Readings:
   * [Ten Simple Rules for Digital Data Storage](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005097) Hart et al. 2016
@@ -86,7 +86,7 @@ Go to your folder in the course directory:
   * [[Permissions and setting up your project directory on ACF]]
   * [[BLAST]]
   * [Fasta file format](https://github.com/mestato/EPP622_2020/blob/master/EPP622_Day5_FastaFormat.pdf)
-  * If time, finish up SWC - [Loops](http://swcarpentry.github.io/shell-novice/05-loop/index.html)
+  * [Video of Lab Session](https://utk.instructuremedia.com/embed/b9f68b45-e167-4aff-b264-eaf541f2fef7)
 * Don't forget [the survey](https://forms.gle/4ZnegTQXNL6KkccR7)
 * A2 assigned
 * A1 due
@@ -94,8 +94,9 @@ Go to your folder in the course directory:
 ###  Monday, September 7
 * Lecture: High throughput sequencing
 * Lab: Shell IV
-  * SWC - Shell Scripts
-  * BLAST Shell Script example
+  * Finish up SWC - [Loops](http://swcarpentry.github.io/shell-novice/05-loop/index.html)
+  * SWC - [Shell Scripts](http://swcarpentry.github.io/shell-novice/06-script/index.html)
+  * [[BLAST Shell Script example]]
 
 ###  Wednesday, September 9
 * DNA I
