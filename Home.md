@@ -96,7 +96,6 @@ Go to your folder in the course directory:
 * Lab: Shell IV
   * Finish up SWC - [Loops](http://swcarpentry.github.io/shell-novice/05-loop/index.html)
   * SWC - [Shell Scripts](http://swcarpentry.github.io/shell-novice/06-script/index.html)
-  * [[BLAST Shell Script example]]
 
 ###  Wednesday, September 9
 * DNA I
