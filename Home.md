@@ -111,7 +111,7 @@ Go to your folder in the course directory:
   * [Recording](https://utk.instructuremedia.com/embed/22249220-00ab-49ef-a32f-f01898b01e8a)
   * [Slides](https://drive.google.com/file/d/18ufM-HkDv_EpYux84at91zLCx9vDF3Dh/view?usp=sharing)
 * Lab:
-  * [[FastQC and Trimmomatic]]
+  * [[FastQC]]
   * [SCP Slides](https://drive.google.com/file/d/173Hjnn7_iHtE9wGhJ1Y-dvxMfwWMsyFM/view?usp=sharing)
 * A3 assigned
 * A2 due
