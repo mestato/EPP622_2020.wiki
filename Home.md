@@ -112,6 +112,7 @@ Go to your folder in the course directory:
   * [Slides](https://drive.google.com/file/d/18ufM-HkDv_EpYux84at91zLCx9vDF3Dh/view?usp=sharing)
 * Lab:
   * [[FastQC and Trimmomatic]]
+  * [SCP Slides](https://drive.google.com/file/d/173Hjnn7_iHtE9wGhJ1Y-dvxMfwWMsyFM/view?usp=sharing)
 * A3 assigned
 * A2 due
 
