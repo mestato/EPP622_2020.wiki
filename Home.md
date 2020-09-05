@@ -102,6 +102,7 @@ Go to your folder in the course directory:
     * [Illumina video](https://www.youtube.com/watch?v=fCd6B5HRaZ8)
     * [PacBio video](https://www.youtube.com/watch?time_continue=173&v=v8p4ph2MAvI&feature=emb_logo)
     * [Oxford Nanopore video](https://nanoporetech.com/resource-centre/introduction-nanopore-sequencing)
+* Survey Results are In! Thanks to all who responded, and here are some of my [[thoughts on Survey 1]]
 * Lab: Shell IV
   * Finish up SWC - [Loops](http://swcarpentry.github.io/shell-novice/05-loop/index.html)
   * SWC - [Shell Scripts](http://swcarpentry.github.io/shell-novice/06-script/index.html)
