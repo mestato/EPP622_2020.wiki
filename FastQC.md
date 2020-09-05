@@ -45,7 +45,7 @@ head ../../../e_coli_data/SRR2584863_2.fastq
 * What does a gz file look like when you look at the head? Why?
 * How many lines are in the unzipped files? How many sequences do they have?
 * How are the uncompressed fastq files structured? How are the pairs arranged? How do you know they are pairs?
-* Do the few reads we've seen have good quality values? How are the quality values changing over the length of the read?
+* Do the few reads we've seen have good quality values? How are the quality values changing over the length of the read? ([See this page](https://support.illumina.com/help/BaseSpace_OLH_009008/Content/Source/Informatics/BS/QualityScoreEncoding_swBS.htm))
 
 You are going to create a [symbolic link](https://linuxize.com/post/how-to-create-symbolic-links-in-linux-using-the-ln-command/) (also called a soft link) to the. gz files.
 
