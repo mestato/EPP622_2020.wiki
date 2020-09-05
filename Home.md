@@ -113,6 +113,7 @@ Go to your folder in the course directory:
 * Lab:
   * [[FastQC]]
   * [SCP Slides](https://drive.google.com/file/d/173Hjnn7_iHtE9wGhJ1Y-dvxMfwWMsyFM/view?usp=sharing)
+  * [FastQ Reference](https://support.illumina.com/help/BaseSpace_OLH_009008/Content/Source/Informatics/BS/QualityScoreEncoding_swBS.htm)
 * A3 assigned
 * A2 due
 
