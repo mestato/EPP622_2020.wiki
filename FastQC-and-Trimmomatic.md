@@ -102,6 +102,11 @@ fastqc -t 2 -o . ../../raw_data/*gz
 
 * What is each parameter doing?
 
+Did it work? What kind of output did it produce?
+```
+ls
+```
+
 Don't forget to keep documenting! Lets add these commands to our commands.sh file. If you aren't sure what you've run, you can use `history`. We can also add the version of fastqc, which you can find with `fastqc -version`.
 
 
@@ -109,12 +114,22 @@ Don't forget to keep documenting! Lets add these commands to our commands.sh fil
 
 I mentioned in the recording of the lecture that fastqc outputs HTML files, which are difficult to view on the command line. We're going to copy them to our laptops. This is a very useful thing to know how to do.
 
+* [SCP Slides](https://drive.google.com/file/d/173Hjnn7_iHtE9wGhJ1Y-dvxMfwWMsyFM/view?usp=sharing)
+
 Here's an example of an scp command, to be run from a terminal on your computer (not from the acf terminal). Replace both instances of username with your own username.
 
 scp username@datamover1.nics.utk.edu:/lustre/haven/proj/UTK0138/username/e_coli/analysis/1_fastqc/*html .
 
 [More info about random hexamer priming not being so random](https://sequencing.qcfail.com/articles/positional-sequence-bias-in-random-primed-libraries/)
 
+### MultiQC
+
+Learn all about [MultiQC](https://multiqc.info/)
+
+This is a super awesome software tool that aggregates results from other tools and makes them prettier and easier to interpret. I haven't been able to install on ACF but you could probably get it running on your own laptop. I went ahead and merged our FastQC files to make a MultiQC file. You can copy it and then scp it to your laptop to view.
+
+```
+```
 
 
 
