@@ -91,7 +91,7 @@ Go to your folder in the course directory:
 * A2 assigned
 * A1 due
 
-###  Monday, September 7
+###  Monday, September 7 - Day 6
 * Lecture: High throughput sequencing
   * [Video of lecture](https://utk.instructuremedia.com/embed/f1f4e8b8-c8d9-4ec7-af7f-29d694f2f7ea)
   * [Slides](https://drive.google.com/file/d/1v6sqgqWZfRTXtmPTKPR0KRpFFOBzpBXi/view?usp=sharing)
@@ -106,7 +106,7 @@ Go to your folder in the course directory:
   * Finish up SWC - [Loops](http://swcarpentry.github.io/shell-novice/05-loop/index.html)
   * SWC - [Shell Scripts](http://swcarpentry.github.io/shell-novice/06-script/index.html)
 
-###  Wednesday, September 9
+###  Wednesday, September 9 - Day 7
 * Lecture: DNA sequencing, quality control and trimming
   * [Recording](https://utk.instructuremedia.com/embed/22249220-00ab-49ef-a32f-f01898b01e8a)
   * [Slides](https://drive.google.com/file/d/18ufM-HkDv_EpYux84at91zLCx9vDF3Dh/view?usp=sharing)
