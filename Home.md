@@ -93,6 +93,11 @@ Go to your folder in the course directory:
 
 ###  Monday, September 7
 * Lecture: High throughput sequencing
+  * [Video of lecture](https://utk.instructuremedia.com/embed/f1f4e8b8-c8d9-4ec7-af7f-29d694f2f7ea)
+  * [Slides](https://drive.google.com/file/d/1v6sqgqWZfRTXtmPTKPR0KRpFFOBzpBXi/view?usp=sharing)
+  * My dogs have something to say about that video:
+    * [Filbert](https://drive.google.com/file/d/10ffowJG98RqLK1pF2QtibZ70DGacWs-j/view?usp=sharing)
+    * [Riley](https://drive.google.com/file/d/1z579BO4zaczQbGg8vTcmTi38hpaUVWG5/view?usp=sharing)
   * Learn about sequencing chemistries from the companies:
     * [Illumina video](https://www.youtube.com/watch?v=fCd6B5HRaZ8)
     * [PacBio video](https://www.youtube.com/watch?time_continue=173&v=v8p4ph2MAvI&feature=emb_logo)
