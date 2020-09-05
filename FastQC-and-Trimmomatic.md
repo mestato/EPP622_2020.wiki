@@ -35,13 +35,17 @@ We need 6 files representing 3 samples (2 files per sample because they are pair
 ```
 ls -lh ../../../e_coli_data
 head ../../../e_coli_data/SRR2584863_1.fastq.gz
+wc -l ../../../e_coli_data/SRR2584863_1.fastq
+wc -l ../../../e_coli_data/SRR2584863_2.fastq
 head ../../../e_coli_data/SRR2584863_1.fastq
 head ../../../e_coli_data/SRR2584863_2.fastq
 ```
 
 * How much space does gzipping a file save?
 * What does a gz file look like when you look at the head? Why?
+* How many lines are in the unzipped files? How many sequences do they have?
 * How are the uncompressed fastq files structured? How are the pairs arranged? How do you know they are pairs?
+* Do the few reads we've seen have good quality values? How are the quality values changing over the length of the read?
 
 You are going to create a [symbolic link](https://linuxize.com/post/how-to-create-symbolic-links-in-linux-using-the-ln-command/) (also called a soft link) to the. gz files.
 
@@ -59,6 +63,59 @@ ls -l
 ```
 
 Now you can see the files and interact with them as though they are in your current directory (even though they aren't!). 
+
+### Stay organized
+
+Remember, we want to put our analysis in a sensible directory structure. Lets get that going...
+
+```
+cd ../
+mkdir analysis
+cd analysis
+mkdir 1_fastqc
+cd 1_fastqc
+```
+
+### FastQC
+
+Learn all about [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/).
+
+
+We want to document all our steps. So let's start a file called `commands.sh`. In that file, lets put some notes:
+```
+## September 5 2020
+
+## Quality check of raw data
+```
+
+First we need to load the module (its already been installed on the ACF). Then we can check out the options for running it.
+
+```
+module load fastqc
+fastqc -help | less
+```
+
+This program is pretty smart and will run each file individually if we give it a list of files. So we can run it on all files like this:
+```
+fastqc -t 2 -o . ../../raw_data/*gz
+```
+
+* What is each parameter doing?
+
+Don't forget to keep documenting! Lets add these commands to our commands.sh file. If you aren't sure what you've run, you can use `history`. We can also add the version of fastqc, which you can find with `fastqc -version`.
+
+
+### Secure copy
+
+I mentioned in the recording of the lecture that fastqc outputs HTML files, which are difficult to view on the command line. We're going to copy them to our laptops. This is a very useful thing to know how to do.
+
+Here's an example of an scp command, to be run from a terminal on your computer (not from the acf terminal). Replace both instances of username with your own username.
+
+scp username@datamover1.nics.utk.edu:/lustre/haven/proj/UTK0138/username/e_coli/analysis/1_fastqc/*html .
+
+[More info about random hexamer priming not being so random](https://sequencing.qcfail.com/articles/positional-sequence-bias-in-random-primed-libraries/)
+
+
 
 
 
