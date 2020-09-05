@@ -102,15 +102,16 @@ Go to your folder in the course directory:
     * [Illumina video](https://www.youtube.com/watch?v=fCd6B5HRaZ8)
     * [PacBio video](https://www.youtube.com/watch?time_continue=173&v=v8p4ph2MAvI&feature=emb_logo)
     * [Oxford Nanopore video](https://nanoporetech.com/resource-centre/introduction-nanopore-sequencing)
-  *
-  *
-  *
 * Lab: Shell IV
   * Finish up SWC - [Loops](http://swcarpentry.github.io/shell-novice/05-loop/index.html)
   * SWC - [Shell Scripts](http://swcarpentry.github.io/shell-novice/06-script/index.html)
 
 ###  Wednesday, September 9
-* DNA I
+* Lecture: DNA sequencing, quality control and trimming
+  * [Recording]()
+  * [Slides](https://drive.google.com/file/d/18ufM-HkDv_EpYux84at91zLCx9vDF3Dh/view?usp=sharing)
+* Lab:
+  * [[FastQC and Trimmomatic]]
 * A3 assigned
 * A2 due
 
