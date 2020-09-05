@@ -45,7 +45,9 @@ head ../../../e_coli_data/SRR2584863_2.fastq
 
 You are going to create a [symbolic link](https://linuxize.com/post/how-to-create-symbolic-links-in-linux-using-the-ln-command/) (also called a soft link) to the. gz files.
 
-What is a symbolic link? A special type of file that points to another file or directory. Kind of like a bookmark. 
+**What is a symbolic link?** A special type of file that points to another file or directory. Kind of like a bookmark. 
+
+**Why are we using it?** Because we don't need to store these files 40 times for every student. This saves room! We'll also see how it allows you to keep your directories need and organized without copying files all over the place.
 
 You should be in your raw_data folder. Check.
 
