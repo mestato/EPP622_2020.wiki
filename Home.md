@@ -108,7 +108,7 @@ Go to your folder in the course directory:
 
 ###  Wednesday, September 9
 * Lecture: DNA sequencing, quality control and trimming
-  * [Recording]()
+  * [Recording](https://utk.instructuremedia.com/embed/22249220-00ab-49ef-a32f-f01898b01e8a)
   * [Slides](https://drive.google.com/file/d/18ufM-HkDv_EpYux84at91zLCx9vDF3Dh/view?usp=sharing)
 * Lab:
   * [[FastQC and Trimmomatic]]
