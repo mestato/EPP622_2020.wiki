@@ -126,9 +126,12 @@ scp username@datamover1.nics.utk.edu:/lustre/haven/proj/UTK0138/username/e_coli/
 
 Learn all about [MultiQC](https://multiqc.info/)
 
-This is a super awesome software tool that aggregates results from other tools and makes them prettier and easier to interpret. I haven't been able to install on ACF but you could probably get it running on your own laptop. I went ahead and merged our FastQC files to make a MultiQC file. You can copy it and then scp it to your laptop to view.
+This is a super awesome software tool that aggregates results from other tools and makes them prettier and easier to interpret. I haven't been able to install on ACF but you could probably get it running on your own laptop using [conda](https://docs.conda.io/en/latest/), which is a python package manager we'll talk about later. I went ahead and merged our FastQC files to make a MultiQC file, then I uploaded it to `/lustre/haven/proj/UTK0138/e_coli_data/multiqc_report.html`. You can secure copy it to your laptop to view.
+
+From a terminal connected to your laptop (not the ACF):
 
 ```
+scp username@datamover1.nics.utk.edu:/lustre/haven/proj/UTK0138/e_coli_data/multiqc_report.html .
 ```
 
 
