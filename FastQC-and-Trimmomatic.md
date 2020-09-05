@@ -30,8 +30,39 @@ cd raw_data
 
 I have already downloaded the data, so you will not have to. But suppose you need to download public data yourself in the future? You can download using URLs from ENA - this is how it is demonstrated in the DC lesson. You can also use [the SRA toolkit](https://www.ncbi.nlm.nih.gov/books/NBK158900/), which is a command-line utility for getting SRA data from NCBI. 
 
+We need 6 files representing 3 samples (2 files per sample because they are paired-end reads). The three SRAs are: SRR2589044, SRR2584863, and SRR2584863. I have put them in /lustre/haven/proj/UTK0138/e_coli_data. Lets check them out.
 
-We need 6 files representing 3 samples (2 files per sample because they are paired-end reads). The three SRAs are: SRR2589044, SRR2584863, and SRR2584863.
+```
+ls -lh ../../../e_coli_data
+head ../../../e_coli_data/SRR2584863_1.fastq.gz
+head ../../../e_coli_data/SRR2584863_1.fastq
+head ../../../e_coli_data/SRR2584863_2.fastq
+```
+
+* How much space does gzipping a file save?
+* What does a gz file look like when you look at the head? Why?
+* How are the uncompressed fastq files structured? How are the pairs arranged? How do you know they are pairs?
+
+You are going to create a [symbolic link](https://linuxize.com/post/how-to-create-symbolic-links-in-linux-using-the-ln-command/) (also called a soft link) to the. gz files.
+
+What is a symbolic link? A special type of file that points to another file or directory. Kind of like a bookmark. 
+
+You should be in your raw_data folder. Check.
+
+```
+pwd
+ln -fs ../../../e_coli_data/*gz .
+ls 
+ls -l
+```
+
+Now you can see the files and interact with them as though they are in your current directory (even though they aren't!). 
+
+
+
+
+
+
 
 
 
