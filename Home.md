@@ -106,17 +106,20 @@ Go to your folder in the course directory:
 * Lab: Shell IV
   * Finish up SWC - [Loops](http://swcarpentry.github.io/shell-novice/05-loop/index.html)
   * SWC - [Shell Scripts](http://swcarpentry.github.io/shell-novice/06-script/index.html)
+* Awesome papers to learn more:
 
 ###  Wednesday, September 9 - Day 7
 * Lecture: DNA sequencing, quality control and trimming
-  * [Recording](https://utk.instructuremedia.com/embed/22249220-00ab-49ef-a32f-f01898b01e8a)
+  * [Recording from Meg](https://utk.instructuremedia.com/embed/22249220-00ab-49ef-a32f-f01898b01e8a)
   * [Slides](https://drive.google.com/file/d/18ufM-HkDv_EpYux84at91zLCx9vDF3Dh/view?usp=sharing)
+  * [Recording from Ryan Kuster](https://utk.instructuremedia.com/embed/9975299c-e823-4ff1-bda4-e450d18c0b86) - Lots more info on fastq and trimming - I learned a lot from this!
 * Lab:
   * [[FastQC]]
   * [SCP Slides](https://drive.google.com/file/d/173Hjnn7_iHtE9wGhJ1Y-dvxMfwWMsyFM/view?usp=sharing)
   * [FastQ Reference](https://support.illumina.com/help/BaseSpace_OLH_009008/Content/Source/Informatics/BS/QualityScoreEncoding_swBS.htm)
 * A3 assigned
 * A2 due
+* Awesome papers to learn more:
 
 ###  Monday, September 14
 * DNA II
