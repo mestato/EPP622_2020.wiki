@@ -106,7 +106,8 @@ Go to your folder in the course directory:
 * Lab: Shell IV
   * Finish up SWC - [Loops](http://swcarpentry.github.io/shell-novice/05-loop/index.html)
   * SWC - [Shell Scripts](http://swcarpentry.github.io/shell-novice/06-script/index.html)
-* Awesome papers to learn more:
+* Paper to learn more:
+  * van Dijk et al. 2018 [The Third Revolution in Sequencing Technology](https://www.sciencedirect.com/science/article/pii/S0168952518300969?casa_token=W_L2pwmcqY0AAAAA:JlWwXNl09qm-86RtHUFJE1LrPOXOYO4hQPS-PgzYWM0DbQR2VSjL-jgHLqmlzeFdhQ_obXqyAg)
 
 ###  Wednesday, September 9 - Day 7
 * Lecture: DNA sequencing, quality control and trimming
@@ -119,7 +120,9 @@ Go to your folder in the course directory:
   * [FastQ Reference](https://support.illumina.com/help/BaseSpace_OLH_009008/Content/Source/Informatics/BS/QualityScoreEncoding_swBS.htm)
 * A3 assigned
 * A2 due
-* Awesome papers to learn more:
+* Papers to learn more:
+  * Del Fabbro et al 2013 [An Extensive Evaluation of Read Trimming Effects on Illumina NGS Data Analysis](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0085024)
+  * [A great blog post and follow up discussion on biostars about whether adapter trimming is necessary](https://www.biostars.org/p/212136/)
 
 ###  Monday, September 14
 * DNA II
