@@ -126,16 +126,21 @@ Go to your folder in the course directory:
   * Del Fabbro et al 2013 [An Extensive Evaluation of Read Trimming Effects on Illumina NGS Data Analysis](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0085024)
   * [A great blog post and follow up discussion on biostars about whether adapter trimming is necessary](https://www.biostars.org/p/212136/)
 
-###  Monday, September 14
-* DNA II
-* [[Batch Jobs on the ACF]]
+###  Monday, September 14 - Day 8 
+* Lecture: Read mapping
+* Lab: DNA II - Read trimming 
+  * [[Trimmomatic]]
 
 ###  Wednesday, September 16
-* DNA III
+* Lecture: ACF batch job submission
+* Lab: DNA III - Read mapping
+  * [[Batch Jobs on the ACF]]
+  * [[Read mapping]]
 * A3 due
 
 ###  Monday, September 21
-* DNA IV
+* Lecture: Variant Calling
+* Lab: DNA IV - Variant Calling
 * Test 1 Assigned
 
 ###  Wednesday, September 23
