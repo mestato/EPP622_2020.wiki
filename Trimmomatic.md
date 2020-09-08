@@ -108,6 +108,12 @@ cat SRR2589044.trim.out
 
 ### Compare the before and after quality
 
-You can now run fastqc on the paired, trimmed files and compare to the raw files. I've done this for you, and also run multiqc. Lets compare them side by side:
-* [Original Files FastQC MultiQC]
-* [Paired and Trimmed Files FastQC MultiQC]
+You can now run fastqc on the paired, trimmed files and compare to the raw files. 
+~~~
+module load
+fastqc -t 2 -o . *.trimmed.paired.fastq
+~~~
+
+I've done this for you, and also run multiqc. Lets compare them side by side:
+* [Original Files FastQC MultiQC]()
+* [Paired and Trimmed Files FastQC MultiQC]()
