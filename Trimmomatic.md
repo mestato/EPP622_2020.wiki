@@ -21,6 +21,8 @@ cd 2_trimmomatic
 
 We'll need to symbolically link to our reads again
 ~~~
+ln -fs ../../../../e_coli_data/*gz .
+ls -l
 ~~~
 
 ### Trimming
