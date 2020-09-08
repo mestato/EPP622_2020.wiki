@@ -42,7 +42,7 @@ SRR2584863_1.fastq.trimmed.paired.fastq \
 SRR2584863_1.fastq.trimmed.unpaired.fastq \
 SRR2584863_2.trimmed.paired.fastq \
 SRR2584863_2.trimmed.unpaired.fastq \
-ILLUMINACLIP:/lustre/haven/proj/UTK0138/software/Trimmomatic-0.39/adapters/NexteraPE-PE.fa:2:30:10:2:keepBothReads SLIDINGWINDOW:4:15 MINLEN:36 
+ILLUMINACLIP:/lustre/haven/proj/UTK0138/software/Trimmomatic-0.39/adapters/NexteraPE-PE.fa:2:30:10:2:keepBothReads SLIDINGWINDOW:4:15 \ MINLEN:36 
 ~~~
 
 Lets break that command down:
@@ -60,11 +60,48 @@ SLIDINGWINDOW:4:15                            # trim bases if the average qualit
 MINLEN:36                                     # discard reads if they are less than 36 bases
 ~~~
 
-## Before and After
-
 So what did Trimmomatic do? What are some ways you can tell?
 
-* look at the log
+* look at what it printed to the command line
 * count the sequences before and after
-* look at the file size before and after
 * rerun fastQC and look at the detailed report 
+
+Lets do the next set of files and also save the output of the command to a file
+
+~~~
+java -jar /lustre/haven/proj/UTK0138/software/Trimmomatic-0.39/trimmomatic-0.39.jar PE \
+SRR2584866_1.fastq.gz \
+SRR2584866_2.fastq.gz \
+SRR2584866_1.fastq.trimmed.paired.fastq \
+SRR2584866_1.fastq.trimmed.unpaired.fastq \
+SRR2584866_2.trimmed.paired.fastq \
+SRR2584866_2.trimmed.unpaired.fastq \
+ILLUMINACLIP:/lustre/haven/proj/UTK0138/software/Trimmomatic-0.39/adapters/NexteraPE-PE.fa:2:30:10:2:keepBothReads SLIDINGWINDOW:4:15 \
+MINLEN:36 \
+> SRR2584866.trim.out
+~~~
+
+Why did it still output some lines to the terminal???
+
+There are two types of output streams - standard out (stdout) and standard error (stderr). If you want to save stdout only, you use `>`. If you want to save both, you can use `>&`.
+[Tons more info on stdout, stderr and stdin if you are interested](https://www.howtogeek.com/435903/what-are-stdin-stdout-and-stderr-on-linux/)
+
+Lets try the `>&` on the third and final set of files.
+
+~~~
+java -jar /lustre/haven/proj/UTK0138/software/Trimmomatic-0.39/trimmomatic-0.39.jar PE \
+SRR2589044_1.fastq.gz \
+SRR2589044_2.fastq.gz \
+SRR2589044_1.fastq.trimmed.paired.fastq \
+SRR2589044_1.fastq.trimmed.unpaired.fastq \
+SRR2589044_2.trimmed.paired.fastq \
+SRR2589044_2.trimmed.unpaired.fastq \
+ILLUMINACLIP:/lustre/haven/proj/UTK0138/software/Trimmomatic-0.39/adapters/NexteraPE-PE.fa:2:30:10:2:keepBothReads SLIDINGWINDOW:4:15 \
+MINLEN:36 \
+>& SRR2589044.trim.out
+~~~
+
+Now we have managed to save the terminal output in a file.
+~~~
+cat SRR2589044.trim.out
+~~~
