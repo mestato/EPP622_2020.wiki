@@ -115,6 +115,7 @@ Go to your folder in the course directory:
   * [Recording from Meg](https://utk.instructuremedia.com/embed/22249220-00ab-49ef-a32f-f01898b01e8a)
   * [Slides](https://drive.google.com/file/d/18ufM-HkDv_EpYux84at91zLCx9vDF3Dh/view?usp=sharing)
   * [Recording from Ryan Kuster](https://utk.instructuremedia.com/embed/9975299c-e823-4ff1-bda4-e450d18c0b86) - Lots more info on fastq and trimming - I learned a lot from this!
+     * [Ryan's son Ezra has something to say about his (vocal) appearance in that video](https://drive.google.com/file/d/1yfShCUjvCKQPXBq_mq4yEcFvOnbmvGaS/view?usp=sharing)
 * Lab:
   * [[FastQC]]
   * [SCP Slides](https://drive.google.com/file/d/173Hjnn7_iHtE9wGhJ1Y-dvxMfwWMsyFM/view?usp=sharing)
