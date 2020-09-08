@@ -106,7 +106,7 @@ Go to your folder in the course directory:
 * Lab: Shell IV
   * Finish up SWC - [Loops](http://swcarpentry.github.io/shell-novice/05-loop/index.html)
   * SWC - [Shell Scripts](http://swcarpentry.github.io/shell-novice/06-script/index.html)
-  * [Recording of lab]()
+  * [Recording of lab](https://utk.instructuremedia.com/embed/a342b51d-ac44-4129-9e12-9370e231924a)
 * Paper to learn more:
   * van Dijk et al. 2018 [The Third Revolution in Sequencing Technology](https://www.sciencedirect.com/science/article/pii/S0168952518300969?casa_token=W_L2pwmcqY0AAAAA:JlWwXNl09qm-86RtHUFJE1LrPOXOYO4hQPS-PgzYWM0DbQR2VSjL-jgHLqmlzeFdhQ_obXqyAg)
 
