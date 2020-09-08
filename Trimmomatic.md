@@ -35,36 +35,36 @@ While the ACF system has Trimmomatic available as a module, its a bit out of dat
 
 Now lets run trimmomatic for both adapter removal and quality on our first pair of reads:
 ~~~
-java -jar /lustre/haven/proj/UTK0138/software/software/Trimmomatic-0.39/trimmomatic-0.39.jar PE \
-../../raw_data/DRR021342_1.fastq \
-../../raw_data/DRR021342_2.fastq \
-DRR021342_1.trimmed.paired.fastq \
-DRR021342_1.trimmed.unpaired.fastq \
-DRR021342_2.trimmed.paired.fastq \
-DRR021342_2.trimmed.unpaired.fastq \
-ILLUMINACLIP:NexteraPE-PE.fa:2:30:10:2:keepBothReads SLIDINGWINDOW:4:15 MINLEN:36
+java -jar /lustre/haven/proj/UTK0138/software/Trimmomatic-0.39/trimmomatic-0.39.jar PE \
+SRR2584863_1.fastq.gz \
+SRR2584863_2.fastq.gz \
+SRR2584863_1.fastq.trimmed.paired.fastq \
+SRR2584863_1.fastq.trimmed.unpaired.fastq \
+SRR2584863_2.trimmed.paired.fastq \
+SRR2584863_2.trimmed.unpaired.fastq \
+ILLUMINACLIP:/lustre/haven/proj/UTK0138/software/Trimmomatic-0.39/adapters/NexteraPE-PE.fa:2:30:10:2:keepBothReads SLIDINGWINDOW:4:15 MINLEN:36 
 ~~~
 
 Lets break that command down:
 ~~~
-trimmomatic PE                     # Paired end mode
-../raw_data/DRR021342_1.fastq      # first read
-../raw_data/DRR021342_2.fastq      # second read
-DRR021342_1.trimmed.paired.fastq   # output - first reads, part of pair, trimmed
-DRR021342_1.trimmed.unpaired.fastq # output - first reads, not paired, trimmed
-DRR021342_2.trimmed.paired.fastq   # output - second reads, part of pair, trimmed
-DRR021342_2.trimmed.unpaired.fastq # output - second reads, not paired, trimmed
-ILLUMINACLIP:/data/apps/trimmomatic/0.36/adapters/TruSeq3-PE.fa:2:30:10 # adapter file
-LEADING:3                          # trim bases at the end of the read if they are less than quality value of 3
-TRAILING:3                         # trim bases at the beginning of the read if they are less than quality value of 3
-SLIDINGWINDOW:4:15                 # trim bases if the average quality over a 4 base window is less than 15
-MINLEN:36                          # discard reads if they are less than 36 bases
+PE                                            # Paired end mode
+SRR2584863_1.fastq.gz                         # forward read file
+SRR2584863_2.fastq.gz                         # reverse read file
+SRR2584863_1.fastq.trimmed.paired.fastq       # output - forward reads, trimmed and still part of a pair
+SRR2584863_1.fastq.trimmed.unpaired.fastq     # output - forward reads, trimmed but not part of a pair
+SRR2584863_2.trimmed.paired.fastq             # output - reverse reads, trimmed and still part of a pair
+SRR2584863_2.trimmed.unpaired.fastq           # output - reverse reads, trimmed but not part of a pair
+ILLUMINACLIP:/lustre/haven/proj/UTK0138/software/Trimmomatic-0.39/adapters/NexteraPE-PE.fa:2:30:10:2:keepBothReads  
+                                              # adapter to trim and keep reads even if there is adapter read through
+SLIDINGWINDOW:4:15                            # trim bases if the average quality over a 4 base window is less than 15
+MINLEN:36                                     # discard reads if they are less than 36 bases
 ~~~
 
 ## Before and After
 
 So what did Trimmomatic do? What are some ways you can tell?
 
+* look at the log
 * count the sequences before and after
 * look at the file size before and after
-* rerun fastQC and look at the detailed report (this is your homework!)
+* rerun fastQC and look at the detailed report 
