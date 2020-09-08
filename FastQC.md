@@ -57,7 +57,7 @@ You should be in your raw_data folder. Check.
 
 ```
 pwd
-ln -fs ../../../e_coli_data/*gz .
+ln -fs ../../../../e_coli_data/*gz .
 ls 
 ls -l
 ```
