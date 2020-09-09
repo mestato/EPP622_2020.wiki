@@ -38,20 +38,22 @@ Now lets run trimmomatic for both adapter removal and quality on our first pair 
 java -jar /lustre/haven/proj/UTK0138/software/Trimmomatic-0.39/trimmomatic-0.39.jar PE \
 SRR2584863_1.fastq.gz \
 SRR2584863_2.fastq.gz \
-SRR2584863_1.fastq.trimmed.paired.fastq \
-SRR2584863_1.fastq.trimmed.unpaired.fastq \
+SRR2584863_1.trimmed.paired.fastq \
+SRR2584863_1.trimmed.unpaired.fastq \
 SRR2584863_2.trimmed.paired.fastq \
 SRR2584863_2.trimmed.unpaired.fastq \
-ILLUMINACLIP:/lustre/haven/proj/UTK0138/software/Trimmomatic-0.39/adapters/NexteraPE-PE.fa:2:30:10:2:keepBothReads SLIDINGWINDOW:4:15 \ MINLEN:36 
+ILLUMINACLIP:/lustre/haven/proj/UTK0138/software/Trimmomatic-0.39/adapters/NexteraPE-PE.fa:2:30:10:2:keepBothReads \
+SLIDINGWINDOW:4:15 \
+MINLEN:36 
 ~~~
 
-Lets break that command down:
+Let's break that command down:
 ~~~
 PE                                            # Paired end mode
 SRR2584863_1.fastq.gz                         # forward read file
 SRR2584863_2.fastq.gz                         # reverse read file
-SRR2584863_1.fastq.trimmed.paired.fastq       # output - forward reads, trimmed and still part of a pair
-SRR2584863_1.fastq.trimmed.unpaired.fastq     # output - forward reads, trimmed but not part of a pair
+SRR2584863_1.trimmed.paired.fastq       # output - forward reads, trimmed and still part of a pair
+SRR2584863_1.trimmed.unpaired.fastq     # output - forward reads, trimmed but not part of a pair
 SRR2584863_2.trimmed.paired.fastq             # output - reverse reads, trimmed and still part of a pair
 SRR2584863_2.trimmed.unpaired.fastq           # output - reverse reads, trimmed but not part of a pair
 ILLUMINACLIP:/lustre/haven/proj/UTK0138/software/Trimmomatic-0.39/adapters/NexteraPE-PE.fa:2:30:10:2:keepBothReads  
@@ -59,6 +61,8 @@ ILLUMINACLIP:/lustre/haven/proj/UTK0138/software/Trimmomatic-0.39/adapters/Nexte
 SLIDINGWINDOW:4:15                            # trim bases if the average quality over a 4 base window is less than 15
 MINLEN:36                                     # discard reads if they are less than 36 bases
 ~~~
+
+Now is the time to save that command into a file called `commands.sh`.
 
 So what did Trimmomatic do? What are some ways you can tell?
 
@@ -72,14 +76,15 @@ Lets do the next set of files and also save the output of the command to a file
 java -jar /lustre/haven/proj/UTK0138/software/Trimmomatic-0.39/trimmomatic-0.39.jar PE \
 SRR2584866_1.fastq.gz \
 SRR2584866_2.fastq.gz \
-SRR2584866_1.fastq.trimmed.paired.fastq \
-SRR2584866_1.fastq.trimmed.unpaired.fastq \
+SRR2584866_1.trimmed.paired.fastq \
+SRR2584866_1.trimmed.unpaired.fastq \
 SRR2584866_2.trimmed.paired.fastq \
 SRR2584866_2.trimmed.unpaired.fastq \
 ILLUMINACLIP:/lustre/haven/proj/UTK0138/software/Trimmomatic-0.39/adapters/NexteraPE-PE.fa:2:30:10:2:keepBothReads SLIDINGWINDOW:4:15 \
 MINLEN:36 \
 > SRR2584866.trim.out
 ~~~
+Don't forget to save that command into a file called `commands.sh`.
 
 Why did it still output some lines to the terminal???
 
@@ -92,14 +97,16 @@ Lets try the `>&` on the third and final set of files.
 java -jar /lustre/haven/proj/UTK0138/software/Trimmomatic-0.39/trimmomatic-0.39.jar PE \
 SRR2589044_1.fastq.gz \
 SRR2589044_2.fastq.gz \
-SRR2589044_1.fastq.trimmed.paired.fastq \
-SRR2589044_1.fastq.trimmed.unpaired.fastq \
+SRR2589044_1.trimmed.paired.fastq \
+SRR2589044_1.trimmed.unpaired.fastq \
 SRR2589044_2.trimmed.paired.fastq \
 SRR2589044_2.trimmed.unpaired.fastq \
 ILLUMINACLIP:/lustre/haven/proj/UTK0138/software/Trimmomatic-0.39/adapters/NexteraPE-PE.fa:2:30:10:2:keepBothReads SLIDINGWINDOW:4:15 \
 MINLEN:36 \
 >& SRR2589044.trim.out
 ~~~
+Don't forget to save that command into a file called `commands.sh`.
+
 
 Now we have managed to save the terminal output in a file.
 ~~~
@@ -110,10 +117,10 @@ cat SRR2589044.trim.out
 
 You can now run fastqc on the paired, trimmed files and compare to the raw files. 
 ~~~
-module load
+module load fastqc
 fastqc -t 2 -o . *.trimmed.paired.fastq
 ~~~
 
 I've done this for you, and also run multiqc. Lets compare them side by side:
-* [Original Files FastQC MultiQC]()
+* [Original Files FastQC MultiQC](https://github.com/mestato/EPP622_2020/raw/master/E_coli_orig.multiqc.html)
 * [Paired and Trimmed Files FastQC MultiQC]()
