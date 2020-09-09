@@ -117,7 +117,8 @@ Go to your folder in the course directory:
   * [Recording from Ryan Kuster](https://utk.instructuremedia.com/embed/9975299c-e823-4ff1-bda4-e450d18c0b86) - Lots more info on fastq and trimming - I learned a lot from this!
      * [Ryan's son Ezra has something to say about his (vocal) appearance in that video](https://drive.google.com/file/d/1yfShCUjvCKQPXBq_mq4yEcFvOnbmvGaS/view?usp=sharing)
 * Lab:
-  * [[FastQC]]
+  * [[FastQC]] Lab
+  * [FastQC software website](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
   * [SCP Slides](https://drive.google.com/file/d/173Hjnn7_iHtE9wGhJ1Y-dvxMfwWMsyFM/view?usp=sharing)
   * [FastQ Reference](https://support.illumina.com/help/BaseSpace_OLH_009008/Content/Source/Informatics/BS/QualityScoreEncoding_swBS.htm)
 * A3 assigned
