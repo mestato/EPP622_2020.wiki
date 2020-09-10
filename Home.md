@@ -130,7 +130,7 @@ Go to your folder in the course directory:
 
 ### Racism and Injustice in the US - Academia and UT resources
 
-Scholarship requires thoughtfulness about the society in which our science takes place, and how that society shapes, steers, or, in some cases, impedes the best science and best outcomes for individual scientists. In tandem with a national teach-in about racism, I'd like to provide you with resources on the impact of racism and injustice and also how we can help enact positive change. These are thought-provoking materials specifically related to being in academia and/or at UTK, and in many cases link to peer-reviewed literature on both the existence of racism and its harmful impacts.  
+Scholarship requires thoughtfulness about the society in which our science takes place, and how that society shapes, steers, or, in some cases, impedes the best science and best outcomes for individual scientists. In tandem with a national teach-in about racism, I'd like to provide you with resources on the impact of racism and injustice and also how we can all personally contribute to positive change. These are thought-provoking materials specifically related to being in academia and/or at UTK, and in many cases link to peer-reviewed literature on both the existence of racism and its harmful impacts.  
 
 * [PNAS and prejudice, by Entomological Society of America’s past president, National Medal of Science winner, and editor-in-chief of PNAS Dr. May Berenbaum](https://www.pnas.org/content/117/29/16710.full)
 * [NIH Director’s Message regarding racism and mental health research](https://www.nimh.nih.gov/about/director/messages/2020/racism-and-mental-health-research-steps-toward-equity.shtml)
