@@ -128,6 +128,16 @@ Go to your folder in the course directory:
   * Del Fabbro et al 2013 [An Extensive Evaluation of Read Trimming Effects on Illumina NGS Data Analysis](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0085024)
   * [A great blog post and follow up discussion on biostars about whether adapter trimming is necessary](https://www.biostars.org/p/212136/)
 
+### Racism and Injustice in the US - Academia and UT resources
+
+Scholarship requires thoughtfulness about the society in which our science takes place. In tandem with a national teach-in about racism, I'd like to provide you with resources on the impact of racism and injustice and also how we can help enact positive change. These are thought-provoking materials specifically related to being in academia and/or at UTK, and in many cases link to peer-reviewed literature on both the existence of racism and its harmful impacts.  
+
+* [PNAS and prejudice, by Entomological Society of America’s past president, National Medal of Science winner, and editor-in-chief of PNAS Dr. May Berenbaum](https://www.pnas.org/content/117/29/16710.full)
+* [NIH Director’s Message regarding racism and mental health research](https://www.nimh.nih.gov/about/director/messages/2020/racism-and-mental-health-research-steps-toward-equity.shtml)
+* [Life in America, the difference between first-degree racism and third-degree racism](https://www.theatlantic.com/business/archive/2020/06/three-degrees-racism-america/613333/)
+* [Importance of belonging](https://advances.sciencemag.org/content/6/29/eaba4677?intcmp=trendmd-adv&_ga=2.17864057.1715355409.1594992959-2053539406.1585315125)
+* [UT’s STRIDE program has a list of published papers on race and gender found here](https://stride.utk.edu/suggested-reading-list/) as well as [a slide deck on how UT is trying to recruit and improve diversity and excellence on campus](https://stride.utk.edu/wp-content/uploads/sites/14/2019/09/STRIDE-Workshop-Presentation-2019-2020-V01.pdf)
+
 ###  Monday, September 14 - Day 8 
 * Lecture: Read mapping
 * Lab: DNA II - Read trimming 
