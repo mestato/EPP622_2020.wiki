@@ -132,11 +132,18 @@ Go to your folder in the course directory:
 
 Scholarship requires thoughtfulness about the society in which our science takes place, and how that society shapes, steers, or, in some cases, impedes the best science and best outcomes for individual scientists. In tandem with a national teach-in about racism, I'd like to provide you with resources on the impact of racism and injustice and also how we can all personally contribute to positive change. These are thought-provoking materials specifically related to being in academia and/or at UTK, and in many cases link to peer-reviewed literature on both the existence of racism and its harmful impacts.  
 
-* [PNAS and prejudice, by Entomological Society of America’s past president, National Medal of Science winner, and editor-in-chief of PNAS Dr. May Berenbaum](https://www.pnas.org/content/117/29/16710.full)
-* [NIH Director’s Message regarding racism and mental health research](https://www.nimh.nih.gov/about/director/messages/2020/racism-and-mental-health-research-steps-toward-equity.shtml)
-* [Life in America, the difference between first-degree racism and third-degree racism](https://www.theatlantic.com/business/archive/2020/06/three-degrees-racism-america/613333/)
-* [Importance of belonging](https://advances.sciencemag.org/content/6/29/eaba4677?intcmp=trendmd-adv&_ga=2.17864057.1715355409.1594992959-2053539406.1585315125)
 * [UT’s STRIDE program has a list of published papers on race and gender found here](https://stride.utk.edu/suggested-reading-list/) as well as [a slide deck on how UT is trying to recruit and improve diversity and excellence on campus](https://stride.utk.edu/wp-content/uploads/sites/14/2019/09/STRIDE-Workshop-Presentation-2019-2020-V01.pdf)
+* [PNAS and prejudice, by National Medal of Science winner, and editor-in-chief of PNAS Dr. May Berenbaum](https://www.pnas.org/content/117/29/16710.full)
+* [NIH Director’s Message regarding racism and mental health research](https://www.nimh.nih.gov/about/director/messages/2020/racism-and-mental-health-research-steps-toward-equity.shtml)
+* [A customized belonging intervention improves retention of socially disadvantaged students at a broad-access university](https://advances.sciencemag.org/content/6/29/eaba4677?intcmp=trendmd-adv&_ga=2.17864057.1715355409.1594992959-2053539406.1585315125)- Murphy et al. 2020
+* [Presumed Incompetent: The Intersections of Race and Class for Women in Academia](https://bookshop.org/books/presumed-incompetent-the-intersections-of-race-and-class-for-women-in-academia/9780874219227) edited by Gabriella Gutiérrez y Muhs, Yolanda Flores Niemann, Carmen G. González, Angela P. Harris
+  * A compilation of 40 stories and studies about the intersecting roles of race, gender, and class in the working lives of women faculty of color.
+* [Does STEM Stand Out? Examining Racial/Ethnic Gaps in Persistence Across Postsecondary Fields](https://journals.sagepub.com/doi/full/10.3102/0013189X19831006) - Riegle-Crumb, King, & Irizarry (2019)
+  * National study showing that “Black and Latina/o youth who begin college as STEM majors are more likely to depart than their White peers.”
+* [Is Science for Us? Black Students’ and Parents’ Views of Science and Science Careers](https://onlinelibrary.wiley.com/doi/full/10.1002/sce.21146) - Archer, Dewitt, & Osborne (2015)
+  * Draws on survey data to address “why science careers are less ‘thinkable’ for young black students” and considers implications for science education.
+* [How Gender and Race Stereotypes Impact the Advancement of Scholars in STEM: Professors’ Biased Evaluations of Physics and Biology Post-Doctoral Candidates](http://faculty.fiu.edu/~aeaton/wp-content/uploads/2019/06/Eaton-Saunders-Jacobson-West-2019.pdf) - Eaton et al. (2019)
+  * Study showing that the perceived race and gender of a postdoctoral applicant’s name affects how an otherwise-identical CV is judged.
 
 ###  Monday, September 14 - Day 8 
 * Lecture: Read mapping
