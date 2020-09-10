@@ -118,6 +118,7 @@ Go to your folder in the course directory:
      * [Ryan's son Ezra has something to say about his (vocal) appearance in that video](https://drive.google.com/file/d/1yfShCUjvCKQPXBq_mq4yEcFvOnbmvGaS/view?usp=sharing)
 * Lab:
   * [[FastQC]] Lab
+    * [Lab Recording](https://utk.instructuremedia.com/embed/0ceaf703-75bb-4fd9-97ad-ed836dd62de2)
   * [FastQC software website](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
   * [SCP Slides](https://drive.google.com/file/d/173Hjnn7_iHtE9wGhJ1Y-dvxMfwWMsyFM/view?usp=sharing)
   * [FastQ Reference](https://support.illumina.com/help/BaseSpace_OLH_009008/Content/Source/Informatics/BS/QualityScoreEncoding_swBS.htm)
