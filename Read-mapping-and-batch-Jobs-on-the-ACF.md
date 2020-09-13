@@ -163,5 +163,8 @@ SRR2589044.sam \
 SRR2589044.sam
 ```
 
+To check up on the job, use `qstat`. 
+
+
 
 
