@@ -76,5 +76,7 @@ You can also get stats from a bam file (in case your read mapper outputs bam dir
 
 
 
+### Create an ACF job file
+
 
 
