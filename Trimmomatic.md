@@ -10,7 +10,7 @@ uname -a
 
 Go to your personal project folder in the class directory. You should have an e_coli folder with the following structure.
 
-![](https://github.com/mestato/epp622/blob/master/2018/Lesson9-%20filesystem.jpg)
+![](https://github.com/mestato/EPP622_2020/blob/master/Day8-filesystemDiagram.png)
 
 New dir. Keep it clean and organized. **Start from the analysis folder.**
 
