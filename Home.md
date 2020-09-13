@@ -13,10 +13,27 @@ Log in
 ``` 
 ssh username@duo.acf.tennessee.edu
 ```
-Get an interactive node
+
+Get an interactive node with only 2Gb of RAM
 ```
-qsub -I -A ACF-UTK0138 -q debug -l walltime=1:00:00,nodes=1:ppn=1,naccesspolicy=singleaccount
+qsub -I -A ACF-UTK0138 -q debug -l walltime=1:00:00,nodes=1:ppn=1,advres=epp622.13776065
 ```
+
+Get an interactive node with 4Gb of RAM
+```
+qsub -I -A ACF-UTK0138 -q debug -l walltime=1:00:00,nodes=1:ppn=2,advres=epp622.13776065
+```
+
+or if the reservation isn't working or is full
+```
+qsub -I -A ACF-UTK0138 -q debug -l walltime=1:00:00,nodes=1:ppn=2
+```
+
+For beacon nodes the amount of memory per core is 16G, so use feature=beacon and ppn=1 to get the minimum of 16 GB memory:
+```
+qsub -I -A ACF-UTK0138 -q debug -l walltime=1:00:00,nodes=1:ppn=1,feature=beacon
+```
+
 Go to your folder in the course directory:
 ```
 /lustre/haven/proj/UTK0138/yourusername
