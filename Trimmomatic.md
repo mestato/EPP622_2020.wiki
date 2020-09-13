@@ -1,6 +1,12 @@
 ### Organize your directory
 
+this lab needs 6Gb of RAM to run. (In the future consider not using trimmomatic! Its a memory hog I couldn't get skewer installed but perhaps sickle or cutAdapt would be good options to try).
+
 Qsub to the acf, then get an interactive session with a computational node. 
+
+```
+qsub -I -A ACF-UTK0138 -q debug -l walltime=1:00:00,nodes=1:ppn=3
+```
 
 Check that you are on a compute node.
 
