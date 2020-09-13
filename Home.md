@@ -157,6 +157,8 @@ Scholarship requires thoughtfulness about the society in which our science takes
     * [Borrows-Wheeler Transform](https://www.youtube.com/watch?v=4n7NPk5lwbI)
     * [FM index](https://www.youtube.com/watch?v=kvVGj5V65io)
   * Some historical context from [Lior Pachter's blog](https://liorpachter.wordpress.com/2015/11/01/what-is-a-read-mapping/)
+  * [SAM format specs](https://samtools.github.io/hts-specs/)
+  * [Decipher the SAM flag](https://www.samformat.info/sam-format-flag)
 
 
 ###  Wednesday, September 16
