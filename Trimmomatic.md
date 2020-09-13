@@ -124,3 +124,34 @@ fastqc -t 2 -o . *.trimmed.paired.fastq
 I've done this for you, and also run multiqc. Lets compare them side by side. to see the HTML, right click on the link, download the file, then open it by double clicking:
 * [Original Files FastQC MultiQC](https://github.com/mestato/EPP622_2020/raw/master/E_coli_orig.multiqc.html)
 * [Paired and Trimmed Files FastQC MultiQC](https://github.com/mestato/EPP622_2020/raw/master/E_coli_trimmed.multiqc.html)
+
+
+### How to make a for loop for this
+
+This task is a bit complicated. We need to take the input file name (for example, "SRR2589044_1.fastq.gz") , trim off the .fastq.gz part, then use the rest to make the output file names (for example, "SRR2589044_1.trimmed.paired.fastq"). How to do this?
+
+We can use a command line utility called [sed](https://www.gnu.org/software/sed/manual/sed.html), which stands for "a stream editor". Sed does lots of cool stuff! We can use it for the above mentioned trimming.
+
+Lets try a quick script to see an example. Open a script called sed.sh
+
+```
+nano sed.sh
+```
+Put this in the script
+
+```
+file="SRR2589044_1.fastq.gz"
+echo $file
+
+trimmedfile=$(echo "$file" | sed 's/.fastq.gz//')
+echo $trimmedfile
+```
+
+Run like this:
+```
+bash sed.sh
+```
+
+We can see it works to alter the variable by trimming off .fastq.gz. Now lets build the for loop:
+```
+
