@@ -151,6 +151,7 @@ Scholarship requires thoughtfulness about the society in which our science takes
   * [Recording]()
 * Lab: DNA II - Read trimming 
   * [[Trimmomatic]]
+  * [Trimmomatic home page](http://www.usadellab.org/cms/?page=trimmomatic)
 * Reading/Additional Resources
   * Canzar and Salzberg 2017 [Short Read Mapping: An Algorithmic Tour](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5425171/pdf/nihms854488.pdf)
   * Ben Langmead (author of bowtie) on YouTube:
@@ -168,6 +169,7 @@ Scholarship requires thoughtfulness about the society in which our science takes
 * Lab: DNA III - Read mapping
   * [[Batch Jobs on the ACF]]
   * [[Read mapping]]
+  * [BWA home page](http://bio-bwa.sourceforge.net/)
 * A3 due
 * Reading:
   * [ACF Documentation](https://www.nics.utk.edu/computing-resources/acf)
