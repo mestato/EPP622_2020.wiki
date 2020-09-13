@@ -121,6 +121,6 @@ module load fastqc
 fastqc -t 2 -o . *.trimmed.paired.fastq
 ~~~
 
-I've done this for you, and also run multiqc. Lets compare them side by side:
+I've done this for you, and also run multiqc. Lets compare them side by side. to see the HTML, right click on the link, download the file, then open it by double clicking:
 * [Original Files FastQC MultiQC](https://github.com/mestato/EPP622_2020/raw/master/E_coli_orig.multiqc.html)
-* [Paired and Trimmed Files FastQC MultiQC]()
+* [Paired and Trimmed Files FastQC MultiQC](https://github.com/mestato/EPP622_2020/raw/master/E_coli_trimmed.multiqc.html)
