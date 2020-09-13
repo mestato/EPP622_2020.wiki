@@ -162,10 +162,10 @@ Scholarship requires thoughtfulness about the society in which our science takes
   * [Decipher the SAM flag](https://www.samformat.info/sam-format-flag)
 
 
-###  Wednesday, September 16
+###  Wednesday, September 16 - Day 9 
 * Lecture: ACF batch job submission
   * [Slides](https://docs.google.com/presentation/d/1XX8ycR5Y7GTZQIlzW9cMoOQjLzoQ6-j30qLArhA6xOA/edit?usp=sharing)
-  * [Recording]()
+  * [Recording](https://utk.instructuremedia.com/embed/ff4bd775-5355-40c8-afe2-910bc9be7464)
 * Lab: DNA III - Read mapping
   * [[Batch Jobs on the ACF]]
   * [[Read mapping]]
