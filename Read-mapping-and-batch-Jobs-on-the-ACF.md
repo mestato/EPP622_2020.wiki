@@ -78,5 +78,90 @@ You can also get stats from a bam file (in case your read mapper outputs bam dir
 
 ### Create an ACF job file
 
+Get back to a log in node (if you have an interactive session, all you have to do is type `exit`)
+
+Lets start a ACF job file called `map.qsh`. Lets start with what we want to do, which is map the two remaining files. Since this is going to run everything in the file, lets throw in the samstats and sort commands too:
+```
+bwa mem \
+Ecoli_REL606.fasta \
+SRR2584866_1.trimmed.paired.fastq \
+SRR2584866_2.trimmed.paired.fastq \
+> SRR2584866.sam
+
+/lustre/haven/proj/UTK0138/software/samtools-1.10/bin/samtools stats \
+SRR2584866.sam \
+> SRR2584866.samstats.txt
+
+/lustre/haven/proj/UTK0138/software/samtools-1.10/bin/samtools sort \
+-o SRR2584866.bam \
+-m 1024M \
+SRR2584866.sam
+
+bwa mem \
+Ecoli_REL606.fasta \
+SRR2589044_1.trimmed.paired.fastq \
+SRR2589044_2.trimmed.paired.fastq \
+> SRR2589044.sam
+
+/lustre/haven/proj/UTK0138/software/samtools-1.10/bin/samtools stats \
+SRR2589044.sam \
+> SRR2589044.samstats.txt
+
+/lustre/haven/proj/UTK0138/software/samtools-1.10/bin/samtools sort \
+-o SRR2589044.bam \
+-m 1024M \
+SRR2589044.sam
+
+```
+
+We don't have to reindex the genome again, since its already got the index files. Next we need to make sure we 
+- put in all the directives we need
+- cd into the working directory
+- load the software
+
+```
+#PBS -S /bin/bash
+#PBS -A ACF-UTK0138
+#PBS -l nodes=1:ppn=2,walltime=01:00:00
+#PBS -l advres=epp622.13776065
+#PBS -N map
+#PBS -m abe
+#PBS -M mstaton1@utk.edu
+
+cd $PBS_O_WORKDIR
+
+module load bwa
+
+bwa mem \
+Ecoli_REL606.fasta \
+SRR2584866_1.trimmed.paired.fastq \
+SRR2584866_2.trimmed.paired.fastq \
+> SRR2584866.sam
+
+/lustre/haven/proj/UTK0138/software/samtools-1.10/bin/samtools stats \
+SRR2584866.sam \
+> SRR2584866.samstats.txt
+
+/lustre/haven/proj/UTK0138/software/samtools-1.10/bin/samtools sort \
+-o SRR2584866.bam \
+-m 2048M \
+SRR2584866.sam
+
+bwa mem \
+Ecoli_REL606.fasta \
+SRR2589044_1.trimmed.paired.fastq \
+SRR2589044_2.trimmed.paired.fastq \
+> SRR2589044.sam
+
+/lustre/haven/proj/UTK0138/software/samtools-1.10/bin/samtools stats \
+SRR2589044.sam \
+> SRR2589044.samstats.txt
+
+/lustre/haven/proj/UTK0138/software/samtools-1.10/bin/samtools sort \
+-o SRR2589044.bam \
+-m 2048M \
+SRR2589044.sam
+```
+
 
 
