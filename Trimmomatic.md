@@ -128,7 +128,9 @@ I've done this for you, and also run multiqc. Lets compare them side by side. to
 
 ### How to make a for loop for this
 
-This task is a bit complicated. We need to take the input file name (for example, "SRR2589044_1.fastq.gz") , trim off the .fastq.gz part, then use the rest to make the output file names (for example, "SRR2589044_1.trimmed.paired.fastq"). How to do this?
+First, lets get our trimmed files out of the way, so we can work on a script to redo them. You can delete them or move them to a new directory called something like `saved`.
+
+This task is a bit complicated. We need to take the input file name (for example, "SRR2589044_1.fastq.gz") , trim off the `_1.fastq.gz` part, then use the rest to make the output file names (for example, "SRR2589044_1.trimmed.paired.fastq"). How to do this?
 
 We can use a command line utility called [sed](https://www.gnu.org/software/sed/manual/sed.html), which stands for "a stream editor". Sed does lots of cool stuff! We can use it for the above mentioned trimming.
 
@@ -143,7 +145,7 @@ Put this in the script
 file="SRR2589044_1.fastq.gz"
 echo $file
 
-trimmedfile=$(echo "$file" | sed 's/.fastq.gz//')
+trimmedfile=$(echo "$file" | sed 's/_1.fastq.gz//')
 echo $trimmedfile
 ```
 
@@ -152,6 +154,55 @@ Run like this:
 bash sed.sh
 ```
 
-We can see it works to alter the variable by trimming off .fastq.gz. Now lets build the for loop:
+We can see it works to alter the variable by trimming off .fastq.gz. Now let's build the for loop. Start small:
+```
+for f in *_1.fastq.gz
+do
+        echo $f
+        basename=$(echo "$f" | sed 's/_1.fastq.gz//')
+        echo $basename
+done
+```
+
+Now add the trimming loop, but keep echoing instead of running:
+```
+for f in *_1.fastq.gz
+do
+        echo $f
+        basename=$(echo "$f" | sed 's/_1.fastq.gz//')
+        echo $basename
+
+        echo "java -jar /lustre/haven/proj/UTK0138/software/Trimmomatic-0.39/trimmomatic-0.39.jar PE \
+        ${basename}_1.fastq.gz \
+        ${basename}_2.fastq.gz \
+        ${basename}_1.trimmed.paired.fastq \
+        ${basename}_1.trimmed.unpaired.fastq \
+        ${basename}_2.trimmed.paired.fastq \
+        ${basename}_2.trimmed.unpaired.fastq \
+        ILLUMINACLIP:/lustre/haven/proj/UTK0138/software/Trimmomatic-0.39/adapters/NexteraPE-PE.fa:2:30:10:2:keepBothReads SLIDINGWINDOW:4:15 \
+        MINLEN:36 \
+        >& ${basename}.trim.out" 
+done
+```
+
+Once you like the output, add the same lines but actually run them (ie put them outside of echo:
+
+```
+for f in *_1.fastq.gz
+do
+        basename=$(echo "$f" | sed 's/_1.fastq.gz//')
+        echo $basename
+
+        java -jar /lustre/haven/proj/UTK0138/software/Trimmomatic-0.39/trimmomatic-0.39.jar PE \
+        ${basename}_1.fastq.gz \
+        ${basename}_2.fastq.gz \
+        ${basename}_1.trimmed.paired.fastq \
+        ${basename}_1.trimmed.unpaired.fastq \
+        ${basename}_2.trimmed.paired.fastq \
+        ${basename}_2.trimmed.unpaired.fastq \
+        ILLUMINACLIP:/lustre/haven/proj/UTK0138/software/Trimmomatic-0.39/adapters/NexteraPE-PE.fa:2:30:10:2:keepBothReads SLIDINGWINDOW:4:15 \
+        MINLEN:36 \
+        >& ${basename}.trim.out
+done
 ```
 
