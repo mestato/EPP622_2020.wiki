@@ -147,8 +147,17 @@ Scholarship requires thoughtfulness about the society in which our science takes
 
 ###  Monday, September 14 - Day 8 
 * Lecture: Read mapping
+  * [Slides]()
+  * [Recording]()
 * Lab: DNA II - Read trimming 
   * [[Trimmomatic]]
+* Reading/Additional Resources
+  * Canzar and Salzberg 2017 [Short Read Mapping: An Algorithmic Tour](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5425171/pdf/nihms854488.pdf)
+  * Ben Langmead (author of bowtie) on YouTube:
+    * [Borrows-Wheeler Transform](https://www.youtube.com/watch?v=4n7NPk5lwbI)
+    * [FM index](https://www.youtube.com/watch?v=kvVGj5V65io)
+  * Some historical context from [Lior Pachter's blog](https://liorpachter.wordpress.com/2015/11/01/what-is-a-read-mapping/)
+
 
 ###  Wednesday, September 16
 * Lecture: ACF batch job submission
