@@ -13,6 +13,12 @@ We will be working with three sample events from the Ara-3 strain of this experi
 ### Directory Set Up
 
 Log in to the ACF, get an interactive terminal and go to your personal project folder in the class directory. 
+
+_Update after recording: this lab needs 6Gb of RAM to run reliably. Use this qsub command:_
+```
+qsub -I -A ACF-UTK0138 -q debug -l walltime=1:00:00,nodes=1:ppn=3,advres=epp622.13776065
+```
+
 Start a project directory (inside your home directory)
 ```
 mkdir e_coli
