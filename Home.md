@@ -169,6 +169,8 @@ Scholarship requires thoughtfulness about the society in which our science takes
   * [[Batch Jobs on the ACF]]
   * [[Read mapping]]
 * A3 due
+* Reading:
+  * [ACF Documentation](https://www.nics.utk.edu/computing-resources/acf)
 
 ###  Monday, September 21
 * Lecture: Variant Calling
