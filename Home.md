@@ -147,7 +147,7 @@ Scholarship requires thoughtfulness about the society in which our science takes
 
 ###  Monday, September 14 - Day 8 
 * Lecture: Read mapping
-  * [Slides]()
+  * [Slides](https://drive.google.com/file/d/1ckJieXaTOlzR73h4M8nUw91E4iXdrb5H/view?usp=sharing)
   * [Recording]()
 * Lab: DNA II - Read trimming 
   * [[Trimmomatic]]
@@ -163,6 +163,8 @@ Scholarship requires thoughtfulness about the society in which our science takes
 
 ###  Wednesday, September 16
 * Lecture: ACF batch job submission
+  * [Slides](https://docs.google.com/presentation/d/1XX8ycR5Y7GTZQIlzW9cMoOQjLzoQ6-j30qLArhA6xOA/edit?usp=sharing)
+  * [Recording]()
 * Lab: DNA III - Read mapping
   * [[Batch Jobs on the ACF]]
   * [[Read mapping]]
