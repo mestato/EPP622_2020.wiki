@@ -14,17 +14,22 @@ module load bwa
 Next, we need to build the index for the reference genome. I've put the reference genome in the same folder as the reads. Its pretty small, so let's copy it over.
 
 ```
-cp ../../../../e_coli_data/GCA_000017985.1_ASM1798v1_genomic.fna .
+cp ../../../../e_coli_data/Ecoli_REL606.fasta .
 ```
+
+How many sequences are in our genome? What is the unique name of the sequence(s)?
 
 And index
 ```
-bwa index GCA_000017985.1_ASM1798v1_genomic.fna 
+bwa index Ecoli_REL606.fasta
 ```
 
-Now we need the reads. Lets do symbolic links again:
+Now lets add to commands.sh.
+
+
+Now we need the reads. Lets do symbolic links *to the trimmed reads*:
 ```
-ln -fs ../../../../e_coli_data/*gz .
+ln -s ../2_trimmomatic/*.trimmed.paired.fastq .
 ls
 ls -l
 ```
@@ -32,39 +37,44 @@ ls -l
 Do the mapping for the first pair of reads. 
 ```
 bwa mem \
-GCA_000017985.1_ASM1798v1_genomic.fna \
-SRR2584863_1.fastq.gz \
-SRR2584863_2.fastq.gz \
+Ecoli_REL606.fasta \
+SRR2584863_1.trimmed.paired.fastq \
+SRR2584863_2.trimmed.paired.fastq \
 > SRR2584863.sam
 ```
-
-Don't forget to put in commands.sh.
+This will take ~4 minutes. Don't forget to put in commands.sh.
 
 There are many flags we could use with bwa mem, [check them out](http://bio-bwa.sourceforge.net/bwa.shtml).
 
 Use head and tail to examine the sam file and see if it looks like we expect.
 
-Now that we have a sam file, we'll want to start using the software package samtools, which has tons of great functions. I installed the latest version in our class folder, so we'll need to use full paths.
+Now that we have a sam file, we'll want to start using the software package samtools, which has tons of great functions. ACF has an older version installed, so I installed the latest version in our class folder, so we'll need to use full paths.
 
-Samtools Documentation
+[Samtools Documentation](http://www.htslib.org/doc/samtools.html)
+
 
 Get some mapping statistics
-
-/lustre/haven/courses/EPP622-2018Fa/software/samtools-1.9/bin/samtools \
+```
+/lustre/haven/proj/UTK0138/software/samtools-1.10/bin/samtools \
 stats \
-DRR021342_BWA_alignments.sam \
-> DRR021342_BWA_alignments.stats
-Clean up read pairing information and flags as recommended by the workflow. (This also goes ahead and converts to bam).
+SRR2584863.sam \
+> SRR2584863.samstats.txt
+```
 
-/lustre/haven/courses/EPP622-2018Fa/software/samtools-1.9/bin/samtools \
-fixmate \
--O bam \
-DRR021342_BWA_alignments.sam \
-DRR021342_BWA_alignments_fixmate.bam
-Next, sort them from name order into coordinate order.
+Now we need to sort and convert to BAM. This saves space and sorted files are usually what other software programs need. this is a particularly memory intensive command, so we will limit the memory with the -m flag.
+```
+/lustre/haven/proj/UTK0138/software/samtools-1.10/bin/samtools sort \
+-o SRR2584863.bam \
+-m 1024M \
+SRR2584863.sam
+```
 
-/lustre/haven/courses/EPP622-2018Fa/software/samtools-1.9/bin/samtools \
-sort \
--O bam \
--o DRR021342_BWA_alignments_fixmate_lanesorted.bam \
-DRR021342_BWA_alignments_fixmate.bam
+You can also get stats from a bam file (in case your read mapper outputs bam directly):
+```
+/lustre/haven/proj/UTK0138/software/samtools-1.10/bin/samtools flagstat SRR2584863.bam
+```
+
+
+
+
+
