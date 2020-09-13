@@ -148,7 +148,7 @@ Scholarship requires thoughtfulness about the society in which our science takes
 ###  Monday, September 14 - Day 8 
 * Lecture: Read mapping
   * [Slides](https://drive.google.com/file/d/1ckJieXaTOlzR73h4M8nUw91E4iXdrb5H/view?usp=sharing)
-  * [Recording]()
+  * [Recording](https://utk.instructuremedia.com/embed/629b1746-6856-476c-95ec-c3fff3086fbf)
 * Lab: DNA II - Read trimming 
   * [[Trimmomatic]]
   * [Trimmomatic home page](http://www.usadellab.org/cms/?page=trimmomatic)
