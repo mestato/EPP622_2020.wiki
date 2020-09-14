@@ -165,6 +165,9 @@ SRR2589044.sam
 
 To check up on the job, use `qstat`. 
 
+When you get an email about the job, check the exit status. That will also let you know if it completed normally or not. 
 
+
+![](https://github.com/mestato/EPP622_2020/blob/master/ACF_exit_codes.png)
 
 
