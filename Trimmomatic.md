@@ -191,7 +191,7 @@ do
 done
 ```
 
-Once you like the output, add the same lines but actually run them (ie put them outside of echo:
+Once you like the output, actually run them (remove the echo):
 
 ```
 for f in *_1.fastq.gz
