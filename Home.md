@@ -167,7 +167,8 @@ Scholarship requires thoughtfulness about the society in which our science takes
   * [Slides](https://drive.google.com/file/d/1ckJieXaTOlzR73h4M8nUw91E4iXdrb5H/view?usp=sharing)
   * [Recording](https://utk.instructuremedia.com/embed/629b1746-6856-476c-95ec-c3fff3086fbf)
 * Lab: DNA II - Read trimming 
-  * [[Trimmomatic]]
+  * [[Trimmomatic]] Lab Instructions
+  * [Lab Recording](https://utk.instructuremedia.com/embed/795ddf83-b006-4a26-ac1f-5a7867d802d6)
   * [Trimmomatic home page](http://www.usadellab.org/cms/?page=trimmomatic)
 * Reading/Additional Resources
   * Canzar and Salzberg 2017 [Short Read Mapping: An Algorithmic Tour](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5425171/pdf/nihms854488.pdf)
