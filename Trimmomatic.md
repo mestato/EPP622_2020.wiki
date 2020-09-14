@@ -1,6 +1,6 @@
 ### Organize your directory
 
-this lab needs 6Gb of RAM to run. (In the future consider not using trimmomatic! Its a memory hog I couldn't get skewer installed but perhaps sickle or cutAdapt would be good options to try).
+this lab needs 6Gb of RAM to run. (In the future consider not using trimmomatic! It uses more memory than it should. I couldn't get skewer installed but perhaps [sickle](https://github.com/najoshi/sickle) would be a good option to try).
 
 Qsub to the acf, then get an interactive session with a computational node. 
 
