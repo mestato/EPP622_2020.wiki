@@ -139,6 +139,7 @@ Go to your folder in the course directory:
   * [FastQC software website](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
   * [SCP Slides](https://drive.google.com/file/d/173Hjnn7_iHtE9wGhJ1Y-dvxMfwWMsyFM/view?usp=sharing)
   * [FastQ Reference](https://support.illumina.com/help/BaseSpace_OLH_009008/Content/Source/Informatics/BS/QualityScoreEncoding_swBS.htm)
+  * [FastQ Reference with the missing ones from above](https://drive5.com/usearch/manual/quality_score.html) - see the Q value on the leftmost column
 * A3 assigned
 * A2 due
 * Papers to learn more:
