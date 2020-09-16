@@ -186,6 +186,7 @@ Scholarship requires thoughtfulness about the society in which our science takes
 * Lecture: ACF batch job submission
   * [Slides](https://docs.google.com/presentation/d/1XX8ycR5Y7GTZQIlzW9cMoOQjLzoQ6-j30qLArhA6xOA/edit?usp=sharing)
   * [Recording](https://utk.instructuremedia.com/embed/ff4bd775-5355-40c8-afe2-910bc9be7464)
+* ACF Guest Speaker
 * Lab: DNA III - Read mapping
   * [[Read mapping and batch Jobs on the ACF]]
   * [BWA home page](http://bio-bwa.sourceforge.net/)
