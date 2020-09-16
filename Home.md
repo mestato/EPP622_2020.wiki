@@ -179,6 +179,8 @@ Scholarship requires thoughtfulness about the society in which our science takes
   * [SAM format specs](https://samtools.github.io/hts-specs/)
   * [Decipher the SAM flag](https://www.samformat.info/sam-format-flag)
 
+### Vols Vote
+[Learn how to register, vote by mail, see a sample ballot and more.](https://volsvote.utk.edu/)
 
 ###  Wednesday, September 16 - Day 9 
 * Lecture: ACF batch job submission
