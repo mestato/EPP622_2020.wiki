@@ -194,6 +194,7 @@ Scholarship requires thoughtfulness about the society in which our science takes
 * A3 due
 * Reading:
   * [ACF Documentation](https://www.nics.utk.edu/computing-resources/acf)
+  * [OIT news and sign up for newsletters](https://oit.utk.edu/news/)
 
 ###  Monday, September 21
 * Lecture: Variant Calling
