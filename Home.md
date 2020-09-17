@@ -188,7 +188,7 @@ Scholarship requires thoughtfulness about the society in which our science takes
   * [Slides](https://docs.google.com/presentation/d/1XX8ycR5Y7GTZQIlzW9cMoOQjLzoQ6-j30qLArhA6xOA/edit?usp=sharing)
   * [Recording](https://utk.instructuremedia.com/embed/ff4bd775-5355-40c8-afe2-910bc9be7464)
 * ACF Guest Speaker
-  * Recording of Nic Csercsevits from the ACF (see time 8:28 to 27:22) - then the lab fails because the ACF is down and the rest is a long help session
+  * [Recording of Nic Csercsevits from the ACF](https://utk.instructuremedia.com/embed/84504f0c-59ef-4491-ad30-2335624f285d) (see time 8:28 to 27:22) - then the lab fails because the ACF is down and the rest is a long help session
 * Lab: DNA III - Read mapping
   * [[Read mapping and batch Jobs on the ACF]]
   * [BWA home page](http://bio-bwa.sourceforge.net/)
