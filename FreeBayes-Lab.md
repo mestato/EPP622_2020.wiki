@@ -89,5 +89,34 @@ cd $PBS_O_WORKDIR
 
 We can filter our results with vcffilter
 ~~~
-vcffilter -f "QUAL > 20" >results.vcf
+bcftools filter -e 'QUAL<20' Ecoli.vcf > Ecoli.filtered20.vcf
 ~~~
+
+How many variants were filtered?
+
+## IGV
+
+Viewing our alignment files is really helpful to evaluate how our SNP calling performed.
+
+First, lets index our genome file
+~~~
+cd ../3_bwa
+../../../../software/samtools-1.10/bin/samtools faidx Ecoli_REL606.fasta
+~~~
+
+Lets transfer our bam, bai and genome files to our laptops, then we can load into [IGV](https://software.broadinstitute.org/software/igv/)
+
+Open a new terminal that is *not* connected to the ACF. Your initial commands to get to your desktop may vary slightly
+```
+cd Desktop
+mkdir Ecoli
+cd ecoli
+scp mstaton1@datamover1.nics.utk.edu:/lustre/haven/proj/UTK0138/mstaton1_labTesting/e_coli/analysis/4_freebayes/*dedup.bam .
+scp mstaton1@datamover1.nics.utk.edu:/lustre/haven/proj/UTK0138/mstaton1_labTesting/e_coli/analysis/4_freebayes/*dedup.bam.bai .
+scp mstaton1@datamover1.nics.utk.edu:/lustre/haven/proj/UTK0138/mstaton1_labTesting/e_coli/analysis/3_bwa/Ecoli_REL606.fasta .
+scp mstaton1@datamover1.nics.utk.edu:/lustre/haven/proj/UTK0138/mstaton1_labTesting/e_coli/analysis/3_bwa/Ecoli_REL606.fasta.bwt .
+
+```
+
+
+
