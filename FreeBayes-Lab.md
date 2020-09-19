@@ -44,18 +44,37 @@ We need to add read groups to our sam files. This was possible to do while we we
 /lustre/haven/proj/UTK0138/software/samtools-1.10/bin/samtools addreplacerg \
 -r "ID:SRR2584863" \
 -r "SM:15kgen" \
-../3_bwa/SRR2584863.bam > 15kgen.bam
+-o 15kgen.bam \
+../3_bwa/SRR2584863.bam
 
 /lustre/haven/proj/UTK0138/software/samtools-1.10/bin/samtools addreplacerg \
 -r "ID:SRR2584866" \
 -r "SM:50kgen" \
-../3_bwa/SRR2584866.bam > 50kgen.bam
+-o 50kgen.bam \
+../3_bwa/SRR2584866.bam 
 
 /lustre/haven/proj/UTK0138/software/samtools-1.10/bin/samtools addreplacerg \
 -r "ID:SRR2589044" \
 -r "SM:5kgen" \
-../3_bwa/SRR2589044.bam  > 5kgen.bam
+-o 5kgen.bam \
+../3_bwa/SRR2589044.bam 
 ~~~
 
-Now we need to mark duplicate reads.We'll use [sambamba](https://github.com/biod/sambamba). Another option is [Picard tools](https://broadinstitute.github.io/picard/)
+Now we need to mark duplicate reads. We'll use [sambamba](https://github.com/biod/sambamba). Another option is [Picard tools](https://broadinstitute.github.io/picard/). This is pretty memory intensive, so we'll need a submission script
 ~~~
+#PBS -S /bin/bash
+#PBS -A ACF-UTK0138
+#PBS -l nodes=1:ppn=2,walltime=01:00:00
+#PBS -l advres=epp622.13776065
+#PBS -N markdups
+#PBS -m abe
+#PBS -M mstaton1@utk.edu
+
+cd $PBS_O_WORKDIR
+
+/lustre/haven/proj/UTK0138/software/sambamba-0.7.1-linux-static markdup 5kgen.bam 5kgen.dedup.bam
+/lustre/haven/proj/UTK0138/software/sambamba-0.7.1-linux-static markdup 15kgen.bam 15kgen.dedup.bam
+/lustre/haven/proj/UTK0138/software/sambamba-0.7.1-linux-static markdup 50kgen.bam 50kgen.dedup.bam
+~~~
+
+
