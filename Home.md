@@ -198,10 +198,18 @@ Scholarship requires thoughtfulness about the society in which our science takes
   * [ACF Documentation](https://www.nics.utk.edu/computing-resources/acf)
   * [OIT news and sign up for newsletters](https://oit.utk.edu/news/)
 
-###  Monday, September 21
+###  Monday, September 21 - Day 10
 * Lecture: Variant Calling
+  * [Recording](https://utk.instructuremedia.com/embed/942dc514-67cc-4e88-9a44-7aa971780447)
+  * [Slides](https://drive.google.com/file/d/1qa_RdtHIuzlkApasdpZ_zfqxB9xBFSTs/view?usp=sharing)
 * Lab: DNA IV - Variant Calling
+  * [[FreeBayes Lab]]
+  * [Freebayes homepage](https://github.com/ekg/freebayes)
+* Reading
+  * Nielson et al 2011 [Genotype and SNP calling from next-generation sequencing data](https://www.nature.com/articles/nrg2986) - A bit older but still great for learning the basic concepts
+  * Hwang et al 2015 [Systematic comparison of variant calling pipelines using gold standard personal exome variants](https://www.nature.com/articles/srep17875) - Mentioned in lecture
 * Test 1 Assigned
+
 
 ###  Wednesday, September 23
 * No Lecture/Lab - Work on Test 1
