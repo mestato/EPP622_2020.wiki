@@ -77,4 +77,17 @@ cd $PBS_O_WORKDIR
 /lustre/haven/proj/UTK0138/software/sambamba-0.7.1-linux-static markdup 50kgen.bam 50kgen.dedup.bam
 ~~~
 
+## Run FreeBayes
 
+
+~~~
+/lustre/haven/proj/UTK0138/software/freebayes/bin/freebayes \
+-f ../3_bwa/Ecoli_REL606.fasta \
+-p 1 \
+*.dedup.bam > Ecoli.vcf
+~~~
+
+We can filter our results with vcffilter
+~~~
+vcffilter -f "QUAL > 20" >results.vcf
+~~~
