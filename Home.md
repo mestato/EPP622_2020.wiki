@@ -205,6 +205,7 @@ Scholarship requires thoughtfulness about the society in which our science takes
 * Lab: DNA IV - Variant Calling
   * [[FreeBayes Lab]]
   * [Freebayes homepage](https://github.com/ekg/freebayes)
+  * [IGV homepage](https://software.broadinstitute.org/software/igv/)
 * Reading
   * Nielson et al 2011 [Genotype and SNP calling from next-generation sequencing data](https://www.nature.com/articles/nrg2986) - A bit older but still great for learning the basic concepts
   * Hwang et al 2015 [Systematic comparison of variant calling pipelines using gold standard personal exome variants](https://www.nature.com/articles/srep17875) - Mentioned in lecture
