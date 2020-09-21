@@ -212,72 +212,72 @@ Scholarship requires thoughtfulness about the society in which our science takes
 * Test 1 Assigned
 
 
-###  Wednesday, September 23
+###  Wednesday, September 23 - Day 11
 * No Lecture/Lab - Work on Test 1
 
-###  Monday, September 28
+###  Monday, September 28 - Day 12
 * No Lecture/Lab - Work on Test 1
 
-###  Wednesday, September 30
+###  Wednesday, September 30 - Day 13
 * Python I
 * Test 1 Due
 
-###  Monday, October 5
+###  Monday, October 5 - Day 14
 * Python II
 * A4 assigned
 
-###  Wednesday, October 7
+###  Wednesday, October 7 - Day 15
 * Python III 
 * Survey 2
 
-###  Monday, October 12
+###  Monday, October 12 - Day 16
 * Python IV
 * A5 assigned
 * A4 Due
 
-###  Wednesday, October 14
+###  Wednesday, October 14 - Day 17
 * Python V
 
-###  Monday, October 19
+###  Monday, October 19 - Day 18
 * GitHub I
 * A5 Due
 
-###  Wednesday, October 21
+###  Wednesday, October 21 - Day 19
 * GitHub II
 * Test 2 Assigned
 
-###  Monday, October 26
+###  Monday, October 26 - Day 20
 * No Lecture/Lab - Work on Test 2
 
-###  Wednesday, October 28
+###  Wednesday, October 28 - Day 21
 * No Lecture/Lab - Work on Test 2
 
-###  Monday, November 2
+###  Monday, November 2 - Day 22
 * RNASeq I
 * Test 2 Due
 
-###  Wednesday, November 4
+###  Wednesday, November 4 - Day 23
 * RNASeq II
 * A6 assigned
 
-###  Monday, November 9
+###  Monday, November 9 - Day 24
 * RNASeq III
 
-###  Wednesday, November 11
+###  Wednesday, November 11 - Day 25
 * RNASeq IV
 * A6 due
 
-###  Monday, November 16
+###  Monday, November 16 - Day 26
 * Regular Expressions
 * Test 3 assigned
 
-###  Wednesday, November 18
+###  Wednesday, November 18 - Day 27
 * No Lecture/Lab - Work on Project 3
 
-###  Monday, November 23
+###  Monday, November 23 - Day 28
 * No Lecture/Lab - Work on Project 3
 
-###  Wednesday, November 25
+###  Wednesday, November 25 - Day 29
 * No Class Day
 * Test 3 due
 * Final Survey for Course through SAIS
