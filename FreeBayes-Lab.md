@@ -111,10 +111,10 @@ Open a new terminal that is *not* connected to the ACF. Your initial commands to
 cd Desktop
 mkdir Ecoli
 cd ecoli
-scp mstaton1@datamover1.nics.utk.edu:/lustre/haven/proj/UTK0138/mstaton1_labTesting/e_coli/analysis/4_freebayes/*dedup.bam .
-scp mstaton1@datamover1.nics.utk.edu:/lustre/haven/proj/UTK0138/mstaton1_labTesting/e_coli/analysis/4_freebayes/*dedup.bam.bai .
-scp mstaton1@datamover1.nics.utk.edu:/lustre/haven/proj/UTK0138/mstaton1_labTesting/e_coli/analysis/3_bwa/Ecoli_REL606.fasta .
-scp mstaton1@datamover1.nics.utk.edu:/lustre/haven/proj/UTK0138/mstaton1_labTesting/e_coli/analysis/3_bwa/Ecoli_REL606.fasta.bwt .
+scp mstaton1@datamover1.nics.utk.edu:/lustre/haven/proj/UTK0138/yourusername/e_coli/analysis/4_freebayes/*dedup.bam .
+scp mstaton1@datamover1.nics.utk.edu:/lustre/haven/proj/UTK0138/yourusername/e_coli/analysis/4_freebayes/*dedup.bam.bai .
+scp mstaton1@datamover1.nics.utk.edu:/lustre/haven/proj/UTK0138/yourusername/e_coli/analysis/3_bwa/Ecoli_REL606.fasta .
+scp mstaton1@datamover1.nics.utk.edu:/lustre/haven/proj/UTK0138/yourusername/e_coli/analysis/3_bwa/Ecoli_REL606.fasta.bwt .
 ```
 
 
