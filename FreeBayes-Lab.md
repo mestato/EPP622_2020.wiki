@@ -87,9 +87,9 @@ cd $PBS_O_WORKDIR
 *.dedup.bam > Ecoli.vcf
 ~~~
 
-We can filter our results with vcffilter
+We can filter our results with bcftools
 ~~~
-bcftools filter -e 'QUAL<20' Ecoli.vcf > Ecoli.filtered20.vcf
+/lustre/haven/proj/UTK0138/software/bcftools-1.10.2/bin/bcftools filter -e 'QUAL<20' Ecoli.vcf > Ecoli.filtered20.vcf
 ~~~
 
 How many variants were filtered?
@@ -98,7 +98,7 @@ How many variants were filtered?
 
 Viewing our alignment files is really helpful to evaluate how our SNP calling performed.
 
-First, lets index our genome file
+First, let's index our genome file
 ~~~
 cd ../3_bwa
 ../../../../software/samtools-1.10/bin/samtools faidx Ecoli_REL606.fasta
@@ -115,7 +115,6 @@ scp mstaton1@datamover1.nics.utk.edu:/lustre/haven/proj/UTK0138/mstaton1_labTest
 scp mstaton1@datamover1.nics.utk.edu:/lustre/haven/proj/UTK0138/mstaton1_labTesting/e_coli/analysis/4_freebayes/*dedup.bam.bai .
 scp mstaton1@datamover1.nics.utk.edu:/lustre/haven/proj/UTK0138/mstaton1_labTesting/e_coli/analysis/3_bwa/Ecoli_REL606.fasta .
 scp mstaton1@datamover1.nics.utk.edu:/lustre/haven/proj/UTK0138/mstaton1_labTesting/e_coli/analysis/3_bwa/Ecoli_REL606.fasta.bwt .
-
 ```
 
 
