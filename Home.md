@@ -204,6 +204,7 @@ Scholarship requires thoughtfulness about the society in which our science takes
   * [Slides](https://drive.google.com/file/d/1qa_RdtHIuzlkApasdpZ_zfqxB9xBFSTs/view?usp=sharing)
 * Lab: DNA IV - Variant Calling
   * [[FreeBayes Lab]]
+    * [Recording of lab](https://utk.instructuremedia.com/embed/3de5fa05-d9bb-45cb-aceb-383fb1428e32)
   * [Freebayes homepage](https://github.com/ekg/freebayes)
   * [IGV homepage](https://software.broadinstitute.org/software/igv/)
 * Reading
