@@ -215,6 +215,7 @@ Scholarship requires thoughtfulness about the society in which our science takes
 
 ###  Wednesday, September 23 - Day 11
 * No Lecture/Lab - Work on Test 1
+* [Very short Q&A session](https://utk.instructuremedia.com/embed/09faeb29-e5ec-44a3-801d-680179519bd3)
 
 ###  Monday, September 28 - Day 12
 * No Lecture/Lab - Work on Test 1
