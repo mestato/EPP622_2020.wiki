@@ -126,7 +126,7 @@ We don't have to reindex the genome again, since its already got the index files
 #PBS -l advres=epp622.13776065
 #PBS -N map
 #PBS -m abe
-#PBS -M mstaton1@utk.edu
+#PBS -M yourusername@utk.edu
 
 cd $PBS_O_WORKDIR
 
