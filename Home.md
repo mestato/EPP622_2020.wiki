@@ -220,10 +220,11 @@ Scholarship requires thoughtfulness about the society in which our science takes
 
 ###  Monday, September 28 - Day 12
 * No Lecture/Lab - Work on Test 1
+* [Q&A about Test 1](https://utk.instructuremedia.com/embed/37b64e9a-2a9f-4494-9baf-c272f118baef) with many helpful topics 
 
 ###  Wednesday, September 30 - Day 13
 * Python I
-  * [Recording of Intro to Python](https://utk.instructuremedia.com/embed/769f0ed7-dab7-48b5-b8b4-b80e2d6311fb)
+  * [Recording of Intro to Python](https://utk.instructuremedia.com/embed/951cf9c3-8733-4db3-9c04-a7e9ccbaf7e3)
   * [Slides](https://drive.google.com/file/d/1eHWNN-GufZKi94iyPR_PMmxB0kOkI9Eh/view?usp=sharing)
 * [Python for Biologists](https://pythonforbiologists.com/)
   * Today we'll cover:
