@@ -40,6 +40,11 @@ Go to your folder in the course directory:
 /lustre/haven/proj/UTK0138/yourusername
 ```
 
+Load python
+```
+module load python/3.6.1
+```
+
 ## Course Materials
 
 ###  Wednesday, August 19 - Day 1
