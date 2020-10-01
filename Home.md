@@ -235,39 +235,42 @@ Scholarship requires thoughtfulness about the society in which our science takes
   * Today we'll cover:
   * [Introduction](https://pythonforbiologists.com/introduction)
   * [Printing and Manipulating Text](https://pythonforbiologists.com/printing-and-manipulating-text)
-* Test 1 Due
+  * [Recording](https://utk.instructuremedia.com/embed/d731591b-c050-437a-a8ff-d3b470572131)
 
 ###  Monday, October 5 - Day 14
 * Python II
   * Recording of Explanation of White Space in Python
 * Continuing with Python for Biologists
   * [Working with Files](https://pythonforbiologists.com/working-with-files)
-* A4 assigned
 
 ###  Wednesday, October 7 - Day 15
 * Python III 
 * Continuing with Python for Biologists
   * [Lists and Loops](https://pythonforbiologists.com/lists-and-loops)
 * Survey 2
+* Test 1 Due
+* A4 assigned
 
 ###  Monday, October 12 - Day 16
 * Python IV
 * Continuing with Python for Biologists
   * [Writing Our Own Functions](https://pythonforbiologists.com/writing-our-own-functions)
-* A5 assigned
-* A4 Due
+
 
 ###  Wednesday, October 14 - Day 17
 * Python V
 * Continuing with Python for Biologists
   * [Conditional Tests](https://pythonforbiologists.com/conditional-tests)
+* A5 assigned
+* A4 Due
 
 ###  Monday, October 19 - Day 18
 * GitHub I
-* A5 Due
+
 
 ###  Wednesday, October 21 - Day 19
 * GitHub II
+* A5 Due
 * Test 2 Assigned
 
 ###  Monday, October 26 - Day 20
