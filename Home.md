@@ -242,6 +242,7 @@ Scholarship requires thoughtfulness about the society in which our science takes
 * Continuing with Python for Biologists
   * Finish up last bit of [Printing and Manipulating Text](https://pythonforbiologists.com/printing-and-manipulating-text)
   * [Working with Files](https://pythonforbiologists.com/working-with-files)
+  * [Recording](https://utk.instructuremedia.com/embed/02f3cdc4-51f8-401f-ae6e-fc647f5be6bf)
 
 ###  Wednesday, October 7 - Day 15
 * Python III 
