@@ -239,15 +239,14 @@ Scholarship requires thoughtfulness about the society in which our science takes
 
 ###  Monday, October 5 - Day 14
 * Python II
-  * Recording of Explanation of White Space in Python
 * Continuing with Python for Biologists
   * [Working with Files](https://pythonforbiologists.com/working-with-files)
 
 ###  Wednesday, October 7 - Day 15
 * Python III 
+  * Recording of Explanation of White Space in Python
 * Continuing with Python for Biologists
   * [Lists and Loops](https://pythonforbiologists.com/lists-and-loops)
-* Survey 2
 * Test 1 Due
 * A4 assigned
 
