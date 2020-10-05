@@ -240,6 +240,7 @@ Scholarship requires thoughtfulness about the society in which our science takes
 ###  Monday, October 5 - Day 14
 * Python II
 * Continuing with Python for Biologists
+  * Finish up last bit of [Printing and Manipulating Text](https://pythonforbiologists.com/printing-and-manipulating-text)
   * [Working with Files](https://pythonforbiologists.com/working-with-files)
 
 ###  Wednesday, October 7 - Day 15
