@@ -243,6 +243,7 @@ Scholarship requires thoughtfulness about the society in which our science takes
   * Finish up last bit of [Printing and Manipulating Text](https://pythonforbiologists.com/printing-and-manipulating-text)
   * [Working with Files](https://pythonforbiologists.com/working-with-files)
   * [Recording](https://utk.instructuremedia.com/embed/02f3cdc4-51f8-401f-ae6e-fc647f5be6bf)
+  * I put the python book as a pdf in the [course files on canvas](https://utk.instructure.com/courses/105041/files?preview=6837789). Please look at the questions at the end of the chapter, they will be essential to answering the quiz questions. For 'Printing and Manipulating Text' the exercises are on pages 36-38 and the solutions are on pages 39-51.
 
 ###  Wednesday, October 7 - Day 15
 * Python III 
