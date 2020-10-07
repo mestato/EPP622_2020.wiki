@@ -251,6 +251,7 @@ Scholarship requires thoughtfulness about the society in which our science takes
   * [Slides](https://drive.google.com/file/d/1YZVYfTFHbPdSYq1rVuUW3RRXhjCSRi19/view?usp=sharing)
 * Continuing with Python for Biologists
   * [Lists and Loops](https://pythonforbiologists.com/lists-and-loops)
+  * [Recording of lab](https://utk.instructuremedia.com/embed/7926ac79-5177-4f6d-8ae8-951661f15faa)
 * Test 1 Due
 * A4 assigned
 
