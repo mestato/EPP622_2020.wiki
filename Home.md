@@ -259,6 +259,7 @@ Scholarship requires thoughtfulness about the society in which our science takes
 * Python IV
 * Continuing with Python for Biologists
   * [Writing Our Own Functions](https://pythonforbiologists.com/writing-our-own-functions)
+  * [Recording of lab](https://utk.instructuremedia.com/embed/53f895cf-e61a-45fa-a991-6e2692a78da1)
 * [Survey 2](https://forms.gle/qd9SFz3TpScfopWD9)
 
 ###  Wednesday, October 14 - Day 17
