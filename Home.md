@@ -263,6 +263,7 @@ Scholarship requires thoughtfulness about the society in which our science takes
 * [Survey 2](https://forms.gle/qd9SFz3TpScfopWD9)
 
 ###  Wednesday, October 14 - Day 17
+* Early voting starts today! If you are registered in TN, check out these [Vols Vote resources](https://volsvote.utk.edu/). 
 * Python V
 * Continuing with Python for Biologists
   * [Conditional Tests](https://pythonforbiologists.com/conditional-tests)
