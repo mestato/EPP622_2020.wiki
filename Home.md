@@ -303,16 +303,16 @@ Scholarship requires thoughtfulness about the society in which our science takes
 ###  Wednesday, November 11 - Day 25
 * RNASeq IV
 * A6 due
-
-###  Monday, November 16 - Day 26
-* Regular Expressions
 * Test 3 assigned
 
+###  Monday, November 16 - Day 26
+* No Lecture/Lab - Work on Test 3
+
 ###  Wednesday, November 18 - Day 27
-* No Lecture/Lab - Work on Project 3
+* No Lecture/Lab - Work on Test 3
 
 ###  Monday, November 23 - Day 28
-* No Lecture/Lab - Work on Project 3
+* No Lecture/Lab - Work on Test 3
 
 ###  Wednesday, November 25 - Day 29
 * No Class Day
