@@ -268,6 +268,7 @@ Scholarship requires thoughtfulness about the society in which our science takes
 * Python V
   * Continuing with Python for Biologists
   * [Conditional Tests](https://pythonforbiologists.com/conditional-tests)
+  * [Recording](https://utk.instructuremedia.com/embed/dfc8c700-39ec-4c32-bc58-95682b9185dc)
 * A5 assigned
 * A4 Due
 
