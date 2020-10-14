@@ -266,17 +266,20 @@ Scholarship requires thoughtfulness about the society in which our science takes
 * Early voting starts today! If you are registered in TN, check out these [Vols Vote resources](https://volsvote.utk.edu/). 
 * [[Responses to Survey 2]]
 * Python V
-* Continuing with Python for Biologists
+  * Continuing with Python for Biologists
   * [Conditional Tests](https://pythonforbiologists.com/conditional-tests)
 * A5 assigned
 * A4 Due
 
 ###  Monday, October 19 - Day 18
-* GitHub I
+* Python VI
+  * [Regular Expressions](https://pythonforbiologists.com/regular-expressions)
 
 
 ###  Wednesday, October 21 - Day 19
-* GitHub II
+* Github lecture/demo
+* Python VI
+  * [Dictionaries](https://pythonforbiologists.com/dictionaries)
 * A5 Due
 * Test 2 Assigned
 
