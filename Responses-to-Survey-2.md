@@ -1,8 +1,10 @@
 Overall:
 * The majority of responses were very positive. 
-* Only 17 people responded. That's less than half, so if you aren't chiming in, then don't expect me to intuit how your experience in the course is going.
+* The flexible format and the ability to be entirely asynchronous is working well for a lot of people.
+* The extensions for quizzes and tests have been appreciated.
+* But...only 17 people responded. That's less than half, so if you aren't chiming in, then don't expect me to intuit how your experience in the course is going. Feel free to message me on slack.
 
-A few negative comments that I can respond to...
+A few other comments that I can respond to...
 
 * The questions should be more intuitive or clear. They are too narrative. Make things easier/simpler/less detailed.
   * That would certainly be the case if this were an undergraduate class. But graduate school and research are all about being able to take what you learned and apply it, or to find a path to the knowledge you need. I'm giving you the tools, but you have to figure out how to employ them and think deeply about the questions. 
