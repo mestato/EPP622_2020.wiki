@@ -1,4 +1,5 @@
 Overall:
+* 65% prefer more python, 30% want github, 6% don't know or don't care.
 * The majority of responses were very positive. 
 * The flexible format and the ability to be entirely asynchronous is working well for a lot of people.
 * The extensions for quizzes and tests have been appreciated.
