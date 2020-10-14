@@ -1,0 +1,20 @@
+Overall:
+* The majority of responses were very positive. 
+* Only 17 people responded. That's less than half, so if you aren't chiming in, then don't expect me to intuit how your experience in the course is going.
+
+A few negative comments that I can respond to...
+
+* The questions should be more intuitive or clear. They are too narrative. Make things easier/simpler/less detailed.
+
+That would certainly be the case if this were an undergraduate class. But graduate school and research are all about being able to take what you learned and apply it, or to find a path to the knowledge you need. I'm giving you the tools, but you have to figure out how to employ them and think deeply about the questions. 
+
+Also, we have a #questions channel on slack, use it. For the last test, a ton of good questions came up and I think anyone paying attention to that channel or participating in asking questions could have gotten an A on the test. 
+
+* Access to videos after the semester/ability to download.
+
+Its fine with me if you have access. I have asked OIT and will get back to you. If nothing else we can move them to youtube before the semester is over
+
+* If we don't do GitHub, could we still get an intro via lecture and/or demonstration.
+
+Yes, that sounds like a good compromise
+
