@@ -275,6 +275,8 @@ Scholarship requires thoughtfulness about the society in which our science takes
 ###  Monday, October 19 - Day 18
 * Python VI
   * [Regular Expressions](https://pythonforbiologists.com/regular-expressions)
+* [Recording](https://utk.instructure.com/courses/105041/external_tools/1509)
+
 
 
 ###  Wednesday, October 21 - Day 19
