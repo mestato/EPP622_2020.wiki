@@ -51,3 +51,5 @@ for seq_record in SeqIO.parse("ls_orchid.fasta", "fasta"):
 
 print("The number of sequences is: " + str(seq_count))
 ```
+
+
