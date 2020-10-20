@@ -289,6 +289,7 @@ Scholarship requires thoughtfulness about the society in which our science takes
     * [GitHub Guides](https://guides.github.com/)
     * [Bitbucket Tutorials](https://www.atlassian.com/git/tutorials)
 * Python VI
+  * [[BioPython]]
   * [Dictionaries](https://pythonforbiologists.com/dictionaries)
 * A5 Due
 * Test 2 Assigned
