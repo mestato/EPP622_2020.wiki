@@ -280,7 +280,7 @@ Scholarship requires thoughtfulness about the society in which our science takes
 
 
 ###  Wednesday, October 21 - Day 19
-* Github lecture/demo
+* Overview of Github lecture/demo
   * [Slides](https://drive.google.com/file/d/1SL2p3qM3yMUpSpa8RdErArYdmsl7JZKX/view?usp=sharing)
   * [Recording]()
   * Learn more github! Lynda is now Linked In Learning, and we have a subscription with UT:
