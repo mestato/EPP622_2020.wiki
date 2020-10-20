@@ -281,8 +281,13 @@ Scholarship requires thoughtfulness about the society in which our science takes
 
 ###  Wednesday, October 21 - Day 19
 * Github lecture/demo
+  * [Slides]()
+  * [Recording]()
   * Learn more github! Lynda is now Linked In Learning, and we have a subscription with UT:
     * [Git Essential Training: The Basics](https://www.linkedin.com/learning-login/share?forceAccount=false&redirect=https%3A%2F%2Fwww.linkedin.com%2Flearning%2Fgit-essential-training-the-basics%3Ftrk%3Dshare_ent_url&account=42574436)
+    * [Software carpentry - Git](http://swcarpentry.github.io/git-novice/)
+    * [GitHub Guides](https://guides.github.com/)
+    * [Bitbucket Tutorials](https://www.atlassian.com/git/tutorials)
 * Python VI
   * [Dictionaries](https://pythonforbiologists.com/dictionaries)
 * A5 Due
