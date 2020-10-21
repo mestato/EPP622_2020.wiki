@@ -58,7 +58,7 @@ from Bio import SeqIO
 
 seq_count = 0
 for seq_record in SeqIO.parse("ls_orchid.fasta", "fasta"):
-    bases = seq_record.seq
+    bases = str(seq_record.seq)
     len_bases = len(bases)
     seq_count += 1
     #print seq name and first 5 characters then total length
