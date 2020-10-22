@@ -291,6 +291,7 @@ Scholarship requires thoughtfulness about the society in which our science takes
 * Python VI
   * [[BioPython]]
   * [Dictionaries](https://pythonforbiologists.com/dictionaries)
+  * [Recording](https://utk.instructuremedia.com/embed/634a84e0-e747-4726-b66a-d4a27003c28a)
 * A5 Due
 * Test 2 Assigned
 
