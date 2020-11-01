@@ -301,6 +301,7 @@ Scholarship requires thoughtfulness about the society in which our science takes
 ###  Wednesday, October 28 - Day 21
 * No Lecture/Lab - Work on Test 2
 * [Help Session Recording](https://utk.instructuremedia.com/embed/29e70248-f0e8-4504-9387-ce1162239267) - Short but a few nice tips on the first problem
+* [Friday help session](https://utk.instructuremedia.com/embed/f05e617e-93a2-4ca2-bab4-a6113b16b15d)
 
 ###  Monday, November 2 - Day 22
 * RNASeq I
