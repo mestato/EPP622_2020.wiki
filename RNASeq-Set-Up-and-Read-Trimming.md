@@ -141,7 +141,7 @@ done
 ```
 We could remove the echo and run it. But what if we want to qsub? Lets build that instead.
 
-## Basic Qsub
+### Turn it into a queue script
 
 ```
 mv trim.sh trim.qsh
