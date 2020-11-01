@@ -98,17 +98,15 @@ python fastq_stats.py LBtree10-400CH.trimmed.fq
 python fastq_stats.py ../../raw_data/LBtree10-400CH.fq
 ```
 
-### Qsub
-We have 6 files to run, let's write a qsub script. (Could we run 6 samples one by one? Sure. But the original project published in [Yu et al 2020](https://www.frontiersin.org/articles/10.3389/fpls.2020.00180/full) had 130 samples! So in real projects you likely want to automate each step to run for all the files.)
+### Loop over all files
+We have 6 files to run, so we need to figure out some automation. (Could we run 6 samples one by one? Sure. But the original project published in [Yu et al 2020](https://www.frontiersin.org/articles/10.3389/fpls.2020.00180/full) had 130 samples! So in real projects you likely want to automate each step to run for all the files.)
 
 There are a lot of options and I want to spend some time exploring all of them.
 1. If you have an interactive session (or your own Linux machine), we can write a shell script with a for loop
 2. We can write a basic qsub script that uses the for loop
 3. What if there are still too many samples to run in one allocation? We can redo the qsub script with a task array. We'll learn that on Wednesday!
 
-### The shell script with a for loop
-
-In trim.sh:
+Starting with the for loop, in trim.sh:
 ```
 for f in ../../raw_data/*bam
 do
