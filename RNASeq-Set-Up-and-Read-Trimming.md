@@ -99,7 +99,138 @@ python fastq_stats.py ../../raw_data/LBtree10-400CH.fq
 ```
 
 ### Qsub
-We have 6 files to run, let's write a qsub script. (Could we run 6 samples one by one? Sure. But the original project published in [Yu et al 2020 had 130 samples](https://www.frontiersin.org/articles/10.3389/fpls.2020.00180/full)! So in real projects you likely want to automate each step to run for all the files.)
+We have 6 files to run, let's write a qsub script. (Could we run 6 samples one by one? Sure. But the original project published in [Yu et al 2020](https://www.frontiersin.org/articles/10.3389/fpls.2020.00180/full) had 130 samples! So in real projects you likely want to automate each step to run for all the files.)
+
+There are a lot of options and I want to spend some time exploring all of them.
+1. If you have an interactive session (or your own Linux machine), we can write a shell script with a for loop
+2. We can write a basic qsub script that uses the for loop
+3. What if there are still too many samples to run in one allocation? We can redo the qsub script with a task array. We'll learn that on Wednesday!
+
+### The shell script with a for loop
+
+In trim.sh:
+```
+for f in ../../raw_data/*bam
+do
+    echo $f
+done
+```
+
+Build up to get to the sample name
+```
+for f in ../../raw_data/*fq
+do
+    echo $f
+    sample=$(basename $f | sed 's/.fq//')
+    echo $sample
+done
+```
+
+Now we can build the sickle command
+```
+for f in ../../raw_data/*fq
+do
+    sample=$(basename $f | sed 's/.fq//')
+    echo $sample
+
+    echo "/lustre/haven/proj/UTK0138/software/sickle-1.33/sickle se \
+    -f $f \
+    -t sanger \
+    -o $sample.trimmed.fq"
+done
+```
+We could remove the echo and run it. But what if we want to qsub? Lets build that instead.
+
+## Basic Qsub
+
+```
+mv trim.sh trim.qsh
+```
+
+Add stuff at the top:
+
+```
+#PBS -S /bin/bash
+#PBS -A ACF-UTK0138
+#PBS -l nodes=1:ppn=2,walltime=01:00:00
+#PBS -l advres=epp622.13776065
+#PBS -N rna-trim
+#PBS -m abe
+#PBS -M yourusername@utk.edu
+
+cd $PBS_O_WORKDIR
+
+for f in ../../raw_data/*fq
+do
+    sample=$(basename $f | sed 's/.fq//')
+    echo $sample
+
+    /lustre/haven/proj/UTK0138/software/sickle-1.33/sickle se \
+    -f $f \
+    -t sanger \
+    -o $sample.trimmed.fq
+done
+```
+
+Now we can qsub it:
+```
+qsub trim.qsh
+```
+
+Check on the status with `qsub`.
+
+Do we have output files?
+
+### More python
+
+What if we wanted to produce a nice table for your paper with all the stats in one table. How can we modify our python script to do that?
+
+First, let's learn how to take a list of files from the command line and iterate over them. Put in test.py:
+
+```
+import sys
+
+for f in sys.argv[1:]:
+        print(f)
+```
+
+To run:
+```
+python test.py *fq
+```
+
+Neat! Now we can expand our original fastq_stats.py:
+```
+from Bio import SeqIO
+import re
+import sys
+
+def get_stats(file_name):
+        seq_count = 0
+        base_count = 0
+        for seq_record in SeqIO.parse(file_name, "fastq"):
+                seq_count += 1
+                base_count += len(str(seq_record.seq))
+        return seq_count, base_count
+
+print("File Name\t# Seqs\t# Bases\tAvg Seq Len")
+
+for trimmed_file in sys.argv[1:]:
+
+        seqs, bases = get_stats(f)
+
+        print( f + "\t", end = "")
+        print(str(seqs) + "\t", end = "")
+        print(str(bases) + "\t", end = "")
+        average_len = bases/seqs
+        print(str(average_len))
+
+```
+
+And if we want to get really fancy, we can use our regex's to find the original file, then create a table with both the original and after trimming stats. (This uses a re.replace which is new)
+
+
+
 
 
 
