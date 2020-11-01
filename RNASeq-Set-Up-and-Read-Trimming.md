@@ -227,9 +227,43 @@ for trimmed_file in sys.argv[1:]:
 
 ```
 
-And if we want to get really fancy, we can use our regex's to find the original file, then create a table with both the original and after trimming stats. (This uses a re.replace which is new)
+And if we want to get really fancy, we can use our regex's to find the original file, then create a table with both the original and after trimming stats. (This uses re.sub which is a new use of regular expressions - find a pattern and replace it with something new.)
 
+```
+from Bio import SeqIO
+import re
+import sys
 
+def get_stats(file_name):
+	seq_count = 0
+	base_count = 0
+	for seq_record in SeqIO.parse(file_name, "fastq"):
+		seq_count += 1
+		base_count += len(str(seq_record.seq))
+	return seq_count, base_count
+
+print("File Name\tOrig # Seqs\tOrig # Bases\tOrig Avg Seq Len\tTrimmed # Seqs\tTrimmed # Bases\tTrimmed Avg Seq Len")
+
+for trimmed_file in sys.argv[1:]:
+
+	orig_file = re.sub(r".trimmed", '', trimmed_file)
+	#print(trimmed_file)
+	#print(orig_file)
+
+	orig_seqs, orig_bases = get_stats("/lustre/haven/proj/UTK0138/apricot_data/"+orig_file)
+	trimmed_seqs, trimmed_bases = get_stats(f)
+
+	print( orig_file + "\t", end = "")
+	print(str(orig_seqs) + "\t", end = "")
+	print(str(orig_bases) + "\t", end = "")
+	orig_average_len = bases/seqs
+	print(str(orig_average_len) + "\t", end="")
+
+	print(str(trimmed_seqs) + "\t", end = "")
+	print(str(trimmed_bases) + "\t", end = "")
+	trimmed_average_len = bases/seqs
+	print(str(trimmed_average_len))
+```
 
 
 
