@@ -30,7 +30,7 @@ Examine the files
 * How many sequences in each fasta and fastq file?
 * What is a gff3?
 
-## Trimming
+### Trimming
 
 We're going to use [sickle](https://github.com/najoshi/sickle) (I know I said cutadapt in the lecture but I didn't want to mess with everyone having to install with conda).
 
