@@ -304,7 +304,15 @@ Scholarship requires thoughtfulness about the society in which our science takes
 * [Friday help session](https://utk.instructuremedia.com/embed/f05e617e-93a2-4ca2-bab4-a6113b16b15d)
 
 ###  Monday, November 2 - Day 22
-* RNASeq I
+* Lecture: RNASeq Intro
+  * [Slides](https://drive.google.com/file/d/1HiPFnlGOAJcxy5HOq-K5WE0-y221zKWE/view?usp=sharing)
+  * Recording
+* Lab: RNASeq I - Read trimming 
+  * [[RNASeq Set Up and Read Trimming]] Lab Instructions
+  * Lab Recording
+* Reading/Additional Resources
+
+
 * Test 2 Due
 
 ###  Wednesday, November 4 - Day 23
