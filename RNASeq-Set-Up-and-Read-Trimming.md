@@ -48,6 +48,8 @@ Lets try one file.
 
 It conveniently gives us a report on the number of reads discarded. But what if we want to know the number of bases discarded? Python to the rescue!
 
+### Python script for stats
+
 Lets set up a quick biopython script to count the sequences
 ```
 from Bio import SeqIO
