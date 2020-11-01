@@ -251,7 +251,7 @@ for trimmed_file in sys.argv[1:]:
 	#print(orig_file)
 
 	orig_seqs, orig_bases = get_stats("/lustre/haven/proj/UTK0138/apricot_data/"+orig_file)
-	trimmed_seqs, trimmed_bases = get_stats(f)
+	trimmed_seqs, trimmed_bases = get_stats(trimmed_file)
 
 	print( orig_file + "\t", end = "")
 	print(str(orig_seqs) + "\t", end = "")
