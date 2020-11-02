@@ -144,7 +144,7 @@ We could remove the echo and run it. But what if we want to qsub? Lets build tha
 ### Turn it into a queue script
 
 ```
-mv trim.sh trim.qsh
+cp trim.sh trim.qsh
 ```
 
 Add stuff at the top:
