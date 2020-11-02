@@ -311,12 +311,16 @@ Scholarship requires thoughtfulness about the society in which our science takes
   * [[RNASeq Set Up and Read Trimming]] Lab Instructions
   * Lab Recording
 * Reading/Additional Resources
-
-
 * Test 2 Due
 
 ###  Wednesday, November 4 - Day 23
-* RNASeq II
+* Lecture: RNASeq Project Design and GFF files
+  * [Slides](https://drive.google.com/file/d/1R0lSTX5Qd_Xbxl9SgUcMT99qJl3V3945/view?usp=sharing)
+  * [Recording](https://utk.instructuremedia.com/embed/930f7f09-0f3d-4d8b-93de-70b3ad6e5980)
+* Lab: RNASeq II - Read mapping and counting
+  * [[RNASeq Read Mapping and Counting]] Lab Instructions
+  * Lab Recording
+* Reading/Additional Resources
 * A6 assigned
 
 ###  Monday, November 9 - Day 24
