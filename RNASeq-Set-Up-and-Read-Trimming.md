@@ -21,7 +21,7 @@ cd raw_data
 Create symbolic links to the raw data. We'll also need the peach genome (we're actually only going to use chromosome 1)
 
 ```
-ln -s /lustre/haven/proj/UTK0138/apricot_data/fq* .
+ln -s /lustre/haven/proj/UTK0138/apricot_data/*fq .
 ln -s /lustre/haven/proj/UTK0138/apricot_data/adapters.fasta .
 ln -s /lustre/haven/proj/UTK0138/apricot_data/Ppersica_298* .
 ```
