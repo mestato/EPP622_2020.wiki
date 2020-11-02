@@ -177,7 +177,7 @@ Now we can qsub it:
 qsub trim.qsh
 ```
 
-Check on the status with `qsub`.
+Check on the status with `qstat`.
 
 Do we have output files?
 
