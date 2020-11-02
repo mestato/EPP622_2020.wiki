@@ -110,7 +110,7 @@ There are a lot of options and I want to spend some time exploring all of them.
 
 Starting with the for loop, in trim.sh:
 ```
-for f in ../../raw_data/*bam
+for f in ../../raw_data/*fq
 do
     echo $f
 done
