@@ -311,7 +311,10 @@ Scholarship requires thoughtfulness about the society in which our science takes
   * [[RNASeq Set Up and Read Trimming]] Lab Instructions
   * Lab Recording
 * Reading/Additional Resources
+  * Li WV, Li JJ. [Modeling and analysis of RNA-seq data: a review from a statistical perspective](https://link.springer.com/article/10.1007/s40484-018-0144-7). Quantitative Biology. 2018 Sep 1;6(3):195-209.
+  * Soneson et al. [Differential analyses for RNA-seq: transcript-level estimates improve gene-level inferences](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4712774/) Version 2. F1000Res. 2015; 4: 1521.
 * Test 2 Due
+
 
 ###  Wednesday, November 4 - Day 23
 * Lecture: RNASeq Project Design and GFF files
