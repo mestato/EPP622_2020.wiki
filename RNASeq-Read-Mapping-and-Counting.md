@@ -12,9 +12,17 @@ qsub -I -A ACF-UTK0138 -q debug -l walltime=1:00:00,nodes=1:ppn=2,advres=epp622.
 ```
 cd /lustre/haven/proj/UTK0138/yourusername/apricot_rnaseq/raw_data
 ls
+```
+First, we need to create a folder to store the index files
+```
+mkdir STAR_idx
+```
+
+Then do the indexing
+```
 /lustre/haven/proj/UTK0138/software/STAR-2.7.6a/bin/Linux_x86_64/STAR \
 --runMode genomeGenerate \
---genomeDir . \
+--genomeDir STAR_idx \
 --genomeFastaFiles Ppersica_298_v2.0.Pp01.fa \
 --runThreadN 1 \
 --genomeSAindexNbases 11 \
@@ -53,6 +61,27 @@ cd ../analysis
 mkdir 2_mapping_STAR
 ```
 
+Mapping of one file
+```
+/lustre/haven/proj/UTK0138/software/STAR-2.7.6a/bin/Linux_x86_64/STAR \
+--genomeDir ../../raw_data/STAR_idx \
+--readFilesIn ../1_trimming/LBtree10-400CH.trimmed.fq \
+--runThreadN 2 \
+--outFileNamePrefix ./LBtree10-400CH \
+--outSAMtype BAM SortedByCoordinate
+```
+
+What do the flags mean?
+
+--genomeDir specifies path to the genome directory where genome indices are stored.
+
+--readFilesIn name(s) (with path) containing the sequences to be mapped (e.g. RNA-seq FASTQ files). 
+
+--outFileNamePrefix specifies the output file location and name.
+
+--outSAMtype BAM SortedByCoordinate specifies to go ahead and get coordinate-sorted BAM files as output (saving us a few steps in creating these files from the sam files)
+
+Let's see what output files you will get.
 ## Next time
 * Install R and R Studio
 * Install DESeq2
