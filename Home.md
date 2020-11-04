@@ -320,7 +320,7 @@ Scholarship requires thoughtfulness about the society in which our science takes
 * Lecture: RNASeq Project Design and GFF files
   * [Slides](https://drive.google.com/file/d/1R0lSTX5Qd_Xbxl9SgUcMT99qJl3V3945/view?usp=sharing)
   * [Recording](https://utk.instructuremedia.com/embed/930f7f09-0f3d-4d8b-93de-70b3ad6e5980)
-* Lab: RNASeq II - Read mapping and counting
+* Lab: RNASeq II - Read mapping 
   * [[RNASeq Read Mapping and Counting]] Lab Instructions
   * Lab Recording
   * [Run nano 2.9.8 on ISAAC](https://github.com/mestato/EPP622_2020/wiki/Run-nano-2.9.8-on-ISAAC)
@@ -329,6 +329,9 @@ Scholarship requires thoughtfulness about the society in which our science takes
 
 ###  Monday, November 9 - Day 24
 * RNASeq III
+* Lab: RNASeq III - Read counting and differential expression
+  * [[Counting with HTseq]] Lab Instructions
+
 
 ###  Wednesday, November 11 - Day 25
 * RNASeq IV
