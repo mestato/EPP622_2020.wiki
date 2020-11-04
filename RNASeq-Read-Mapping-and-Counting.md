@@ -105,12 +105,12 @@ for f in  ../1_trimming/*.trimmed.fq
 do
         samplename=$(basename $f | sed 's/.trimmed.fq//')
         echo $samplename
-        #echo "/lustre/haven/proj/UTK0138/software/STAR-2.7.6a/bin/Linux_x86_64/STAR \
-        #--genomeDir ../../raw_data/STAR_idx \
-        #--readFilesIn $f \
-        #--runThreadN 2 \
-        #--outFileNamePrefix $samplename \
-        #--outSAMtype BAM SortedByCoordinate "
+        echo "/lustre/haven/proj/UTK0138/software/STAR-2.7.6a/bin/Linux_x86_64/STAR \
+        --genomeDir ../../raw_data/STAR_idx \
+        --readFilesIn $f \
+        --runThreadN 2 \
+        --outFileNamePrefix $samplename \
+        --outSAMtype BAM SortedByCoordinate "
 done
 ```
 Once you are happy with the output, add the queue directives at the top and remove the echo.
@@ -121,8 +121,8 @@ Once you are happy with the output, add the queue directives at the top and remo
 #PBS -l nodes=1:ppn=2,walltime=01:00:00
 #PBS -l advres=epp622.13776065
 #PBS -N rna-map
-#PBS -m abe
-#PBS -M yourusername@utk.edu
+#PBS -m e
+#PBS -M mstaton1@utk.edu
 
 cd $PBS_O_WORKDIR
 
@@ -130,12 +130,12 @@ for f in  ../1_trimming/*.trimmed.fq
 do
         samplename=$(basename $f | sed 's/.trimmed.fq//')
         echo $samplename
-        #echo "/lustre/haven/proj/UTK0138/software/STAR-2.7.6a/bin/Linux_x86_64/STAR \
-        #--genomeDir ../../raw_data/STAR_idx \
-        #--readFilesIn $f \
-        #--runThreadN 2 \
-        #--outFileNamePrefix $samplename \
-        #--outSAMtype BAM SortedByCoordinate "
+        /lustre/haven/proj/UTK0138/software/STAR-2.7.6a/bin/Linux_x86_64/STAR \
+        --genomeDir ../../raw_data/STAR_idx \
+        --readFilesIn $f \
+        --runThreadN 2 \
+        --outFileNamePrefix $samplename \
+        --outSAMtype BAM SortedByCoordinate
 done
 
 ```
@@ -242,6 +242,48 @@ outfile=$(echo $infile | sed 's/.fastq/.trimmed.fastq/')
 A more understandable way to get a certain line from a file might be:
 ```
 infile=$(head -n ${PBS_ARRAYID} | tail -n 1)
+```
+
+### Finish mapping Apricot reads
+
+Okay, lets take what we've learned and go back to our apricot samples. We'll hide our current results in the folder done so we can see if this works.
+
+```
+cd ../2_mapping_STAR
+mkdir done
+mv LB* done
+```
+
+Make our file of input file names:
+```
+ls ../1_trimming/*.trimmed.fq > filenames.txt
+
+```
+
+And our qsub, which we can call map_task_array.sh:
+```
+#PBS -S /bin/bash
+#PBS -A ACF-UTK0138
+#PBS -l nodes=1:ppn=2,walltime=01:00:00
+#PBS -l advres=epp622.13776065
+#PBS -N rna-map
+#PBS -m abe
+#PBS -M yourusername@utk.edu
+#PBS -t 1-6
+
+cd $PBS_O_WORKDIR
+
+infile=$(sed -n -e "${PBS_ARRAYID} p" filenames.txt)
+
+samplename=$(basename $infile | sed 's/.trimmed.fq//')
+
+/lustre/haven/proj/UTK0138/software/STAR-2.7.6a/bin/Linux_x86_64/STAR \
+--genomeDir ../../raw_data/STAR_idx \
+--readFilesIn $infile \
+--runThreadN 2 \
+--outFileNamePrefix $samplename \
+--outSAMtype BAM SortedByCoordinate
+
 ```
 
 
