@@ -86,15 +86,15 @@ Let's see what output files you will get.
 ls
 ```
 
-Log.out: main log file with a lot of detailed information about the run. This file is most useful for troubleshooting and debugging.
+`Log.out`: main log file with a lot of detailed information about the run. This file is most useful for troubleshooting and debugging.
 
-Log.progress.out: reports job progress statistics, such as the number of processed reads, % of mapped reads etc. It is updated in 1 minute intervals.
+`Log.progress.out`: reports job progress statistics, such as the number of processed reads, % of mapped reads etc. It is updated in 1 minute intervals.
 
-Log.final.out: summary mapping statistics after mapping job is complete, very useful for quality control. The statistics are calculated for each read (single- or paired-end) and then summed or averaged over all reads. 
+`Log.final.out`: summary mapping statistics after mapping job is complete, very useful for quality control. The statistics are calculated for each read (single- or paired-end) and then summed or averaged over all reads. 
 
-SJ.out.tab: each splicing is counted in the numbers of splices, which would correspond to summing the counts in SJ.out.tab.
+`SJ.out.tab`: each splicing is counted in the numbers of splices, which would correspond to summing the counts in SJ.out.tab.
 
-Aligned.out.bam: alignments in coordinate-sorted BAM format.
+`Aligned.out.bam`: alignments in coordinate-sorted BAM format.
 
 ### Write a for loop in a qsub
 
