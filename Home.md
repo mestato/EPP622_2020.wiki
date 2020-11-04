@@ -334,6 +334,7 @@ Scholarship requires thoughtfulness about the society in which our science takes
 
 ###  Wednesday, November 11 - Day 25
 * RNASeq IV
+* Rclone
 * A6 due
 * Test 3 assigned
 
