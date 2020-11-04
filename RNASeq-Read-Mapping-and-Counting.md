@@ -213,7 +213,10 @@ ls *fastq > filenames.txt
 
 You can check it worked with nano or cat.
 
-Now a quick tweak to submission script.
+Now tweaking the submission script. First, we'll use sed to take the number provided from ${PBS_ARRAYID} and pull out the corresponding line number in filenames.txt. Next, we'll use sed again to create the output filename (using a regex and the input filename)
+
+So what is this sed thing we keep seeing? [Stream editor](https://www.gnu.org/software/sed/manual/sed.html) has a ton of useful features to manipulate strings on the command line or in a bash script! Tons of tutorials exist, [this](https://www.grymoire.com/Unix/Sed.html) looks like a good one.
+
 ```
 #PBS -S /bin/bash
 #PBS -A ACF-UTK0138
@@ -236,7 +239,11 @@ outfile=$(echo $infile | sed 's/.fastq/.trimmed.fastq/')
     -o $outfile
 ```
 
-So what is this sed thing we keep seeing? [Stream editor](https://www.gnu.org/software/sed/manual/sed.html) has a ton of useful features to manipulate strings on the command line or in a bash script! Tons of tutorials exist, [this](https://www.grymoire.com/Unix/Sed.html) looks like a good one.
+A more understandable way to get a certain line from a file might be:
+```
+infile=$(head -n ${PBS_ARRAYID} | tail -n 1)
+```
+
 
 ## Next time
 * Install R and R Studio
