@@ -322,13 +322,12 @@ Scholarship requires thoughtfulness about the society in which our science takes
   * [Recording](https://utk.instructuremedia.com/embed/930f7f09-0f3d-4d8b-93de-70b3ad6e5980)
 * Lab: RNASeq II - Read mapping 
   * [[RNASeq Read Mapping and Counting]] Lab Instructions
-  * Lab Recording
+  * [Lab Recording](https://utk.instructuremedia.com/embed/3a281624-b96f-449f-bc4b-97073a934918)
   * [Run nano 2.9.8 on ISAAC](https://github.com/mestato/EPP622_2020/wiki/Run-nano-2.9.8-on-ISAAC)
-* Reading/Additional Resources
 * A6 assigned
 
 ###  Monday, November 9 - Day 24
-* RNASeq III
+* RNASeq III - Statistics of RNASeq differential gene expression
 * Lab: RNASeq III - Read counting and differential expression
   * [[Counting with HTseq]] Lab Instructions
 
