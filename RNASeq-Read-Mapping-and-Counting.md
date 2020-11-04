@@ -122,7 +122,7 @@ Once you are happy with the output, add the queue directives at the top and remo
 #PBS -l advres=epp622.13776065
 #PBS -N rna-map
 #PBS -m e
-#PBS -M mstaton1@utk.edu
+#PBS -M youremail@vols.utk.edu
 
 cd $PBS_O_WORKDIR
 
