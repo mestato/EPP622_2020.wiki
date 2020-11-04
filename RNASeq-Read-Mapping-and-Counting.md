@@ -82,6 +82,162 @@ What do the flags mean?
 --outSAMtype BAM SortedByCoordinate specifies to go ahead and get coordinate-sorted BAM files as output (saving us a few steps in creating these files from the sam files)
 
 Let's see what output files you will get.
+```
+ls
+```
+
+Log.out: main log file with a lot of detailed information about the run. This file is most useful for troubleshooting and debugging.
+
+Log.progress.out: reports job progress statistics, such as the number of processed reads, % of mapped reads etc. It is updated in 1 minute intervals.
+
+Log.final.out: summary mapping statistics after mapping job is complete, very useful for quality control. The statistics are calculated for each read (single- or paired-end) and then summed or averaged over all reads. 
+
+SJ.out.tab: each splicing is counted in the numbers of splices, which would correspond to summing the counts in SJ.out.tab.
+
+Aligned.out.bam: alignments in coordinate-sorted BAM format.
+
+### Write a for loop in a qsub
+
+In map.sh, first build the for loop
+
+```
+for f in  ../1_trimming/*.trimmed.fq
+do
+        samplename=$(basename $f | sed 's/.trimmed.fq//')
+        echo $samplename
+        #echo "/lustre/haven/proj/UTK0138/software/STAR-2.7.6a/bin/Linux_x86_64/STAR \
+        #--genomeDir ../../raw_data/STAR_idx \
+        #--readFilesIn $f \
+        #--runThreadN 2 \
+        #--outFileNamePrefix $samplename \
+        #--outSAMtype BAM SortedByCoordinate "
+done
+```
+Once you are happy with the output, add the queue directives at the top and remove the echo.
+
+```
+#PBS -S /bin/bash
+#PBS -A ACF-UTK0138
+#PBS -l nodes=1:ppn=2,walltime=01:00:00
+#PBS -l advres=epp622.13776065
+#PBS -N rna-map
+#PBS -m abe
+#PBS -M yourusername@utk.edu
+
+cd $PBS_O_WORKDIR
+
+for f in  ../1_trimming/*.trimmed.fq
+do
+        samplename=$(basename $f | sed 's/.trimmed.fq//')
+        echo $samplename
+        #echo "/lustre/haven/proj/UTK0138/software/STAR-2.7.6a/bin/Linux_x86_64/STAR \
+        #--genomeDir ../../raw_data/STAR_idx \
+        #--readFilesIn $f \
+        #--runThreadN 2 \
+        #--outFileNamePrefix $samplename \
+        #--outSAMtype BAM SortedByCoordinate "
+done
+
+```
+
+# Task Arrays
+Also known as job arrays.
+
+So what are task arrays? From the documentation:
+
+#PBS -t <num-jobs>	Specifies the number of jobs to run in a job array. Job arrays execute the same job with multiple runs. The -t option accepts a single integer (e.g. 10), a range of integers (e.g. 5-10), or multiple integers (e.g. 5,10,20,50). Users can control how many tasks execute concurrently with the %<jobs-to-execute> flag. For example, to execute five jobs at once in a 20 job array, use #PBS -t 20%5 in the job script.
+
+Okay.... so why would I want to know about this? [Lets explore this page](https://arc.leeds.ac.uk/using-the-systems/why-have-a-scheduler/advanced-sge-task-arrays/)
+
+Perhaps a real world example...
+
+You have 60 fastq file and each one takes 6 hours to map. So in 24 hours if they are run back to back, I might get to 6 finished jobs. That's a lot of qsub scripts. How can i get them to run concurrently?
+
+You could write 100 qsub jobs. You can write a python script to write 100 qsub jobs and automatically submit them (this is actually what my lab usually does but now that we have task arrays this is more convenient!).
+
+Instead, a task array will take a single parameter and essentially act like a giant for loop! yea!
+
+Lets see an example. The easiest example is with files with convenient numbers.
+
+```
+cd ../
+mkdir task_array
+cd task_array
+```
+
+Copy some sample files
+```
+cp ../../../../task_array_files/numbered_files/*fastq .
+ls
+wc -l *
+```
+
+We need to trim them. Hmm. Lets make a task array job!
+
+```
+#PBS -S /bin/bash
+#PBS -A ACF-UTK0138
+#PBS -l nodes=1:ppn=1,walltime=00:05:00
+#PBS -l advres=epp622.13776065
+#PBS -N rna-trim
+#PBS -m a
+#PBS -M yourusername@utk.edu
+#PBS -t 1-60
+
+cd $PBS_O_WORKDIR
+
+/lustre/haven/proj/UTK0138/software/sickle-1.33/sickle se \
+    -f Sample$PBS_ARRAYID.fastq \
+    -t sanger \
+    -o Sample$PBS_ARRAYID.trimmed.fastq
+```
+
+Okay great but... my files aren't ever named in order by numbers. So how am I going to deal with that? Handy little sed command (from the [same webpage](https://arc.leeds.ac.uk/using-the-systems/why-have-a-scheduler/advanced-sge-task-arrays/) as above... Thanks Leeds Uni!)
+
+```
+mkdir ../task_array2
+cd ../task_array2
+```
+
+Get a new set of files with more realistic names
+```
+cp ../../../../task_array_files/named_files/*fastq .
+ls -l
+wc -l *
+```
+
+And lets put those names in a file:
+```
+ls *fastq > filenames.txt
+```
+
+You can check it worked with nano or cat.
+
+Now a quick tweak to submission script.
+```
+#PBS -S /bin/bash
+#PBS -A ACF-UTK0138
+#PBS -l nodes=1:ppn=1,walltime=00:05:00
+#PBS -l advres=epp622.13776065
+#PBS -N rna-trim
+#PBS -m a
+#PBS -M yourusername@utk.edu
+#PBS -t 1-60
+
+cd $PBS_O_WORKDIR
+
+infile=$(sed -n -e "${PBS_ARRAYID} p" filenames.txt)
+
+outfile=$(echo $infile | sed 's/.fastq/.trimmed.fastq/')
+
+/lustre/haven/proj/UTK0138/software/sickle-1.33/sickle se \
+    -f $infile \
+    -t sanger \
+    -o $outfile
+```
+
+So what is this sed thing we keep seeing? [Stream editor](https://www.gnu.org/software/sed/manual/sed.html) has a ton of useful features to manipulate strings on the command line or in a bash script! Tons of tutorials exist, [this](https://www.grymoire.com/Unix/Sed.html) looks like a good one.
+
 ## Next time
 * Install R and R Studio
 * Install DESeq2
