@@ -20,7 +20,7 @@ Save the file and exit. Then type the following command on terminal -
 ```
 source ~/.bashrc
 ```
-You should be all set now. If you type `nano --version` on terminal you should an output like this -
+You should be all set now. If you type `nano --version` on terminal you should see an output like this -
 ```
 GNU nano, version 2.9.8
  (C) 1999-2011, 2013-2018 Free Software Foundation, Inc.
