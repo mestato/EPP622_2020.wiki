@@ -323,6 +323,7 @@ Scholarship requires thoughtfulness about the society in which our science takes
 * Lab: RNASeq II - Read mapping and counting
   * [[RNASeq Read Mapping and Counting]] Lab Instructions
   * Lab Recording
+  * [Run nano 2.9.8 on ISAAC](https://github.com/mestato/EPP622_2020/wiki/Run-nano-2.9.8-on-ISAAC)
 * Reading/Additional Resources
 * A6 assigned
 
