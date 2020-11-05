@@ -94,7 +94,7 @@ for site in cancer_sites:
 def trim_adapter(dna, adapter):
 	# find the location of the first base of the adapter in dna
 	index = dna.find(adapter)
-	# using the length of the adapter, select the portion of dna after the adapter sequence
+	# using the index and length of the adapter select the portion of dna after the adapter sequence
 	clean_dna = dna[index + len(adapter) : ]
 	# return original dna if adapter is not found
 	if dna.find(adapter) == -1:
