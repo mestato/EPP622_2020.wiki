@@ -325,6 +325,7 @@ Scholarship requires thoughtfulness about the society in which our science takes
   * [Lab Recording](https://utk.instructuremedia.com/embed/3a281624-b96f-449f-bc4b-97073a934918)
   * [Run nano 2.9.8 on ISAAC](https://github.com/mestato/EPP622_2020/wiki/Run-nano-2.9.8-on-ISAAC)
 * A6 assigned
+* [Python scripts for Quiz 4 and Quiz 5](https://github.com/mestato/EPP622_2020/wiki/Python-scripts-for-Quiz-4-and-Quiz-5)
 
 ###  Monday, November 9 - Day 24
 * RNASeq III - Statistics of RNASeq differential gene expression
