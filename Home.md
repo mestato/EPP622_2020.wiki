@@ -328,10 +328,16 @@ Scholarship requires thoughtfulness about the society in which our science takes
 * [Python scripts for Quiz 4 and Quiz 5](https://github.com/mestato/EPP622_2020/wiki/Python-scripts-for-Quiz-4-and-Quiz-5)
 
 ###  Monday, November 9 - Day 24
-* RNASeq III - Statistics of RNASeq differential gene expression
-* Lab: RNASeq III - Read counting and differential expression
-  * [[Counting with HTseq]] Lab Instructions
-
+* RNASeq III - Normalization and Data Exploration
+* Lab: RNASeq III - Read counting and data exploration
+  * [[Counting with HTseq and PCAs]] Lab Instructions
+* Papers:
+   * Li WV, Li JJ. [Modeling and analysis of RNA-seq data: a review from a statistical perspective.](https://link.springer.com/article/10.1007/s40484-018-0144-7) Quantitative Biology. 2018 Sep 1;6(3):195-209.
+   * Maza E, Frasse P, Senin P, Bouzayen M, Zouine M. [Comparison of normalization methods for differential gene expression analysis in RNA-Seq experiments: a matter of relative size of studied transcriptomes.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3918003/) Communicative & integrative biology. 2013 Nov 9;6(6):e25849.
+* Other Sites:
+  * Harvard Chan Bioinformatics Core [RNASeq DEG Workshop](https://github.com/hbctraining/DGE_workshop)
+    * Material on [Normalization](https://hbctraining.github.io/DGE_workshop/lessons/02_DGE_count_normalization.html)
+  * RNASeq Blog: [RPKM, FPKM and TPM, clearly explained](https://www.rna-seqblog.com/rpkm-fpkm-and-tpm-clearly-explained/). Including video from StatQuest.
 
 ###  Wednesday, November 11 - Day 25
 * RNASeq IV
