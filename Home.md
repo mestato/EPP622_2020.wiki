@@ -329,6 +329,7 @@ Scholarship requires thoughtfulness about the society in which our science takes
 
 ###  Monday, November 9 - Day 24
 * RNASeq III - Normalization and Data Exploration
+  * [Slides](https://drive.google.com/file/d/1RsTQ4A2iZz2R95ybLts8gdtz3eJDhTnn/view?usp=sharing)
 * Lab: RNASeq III - Read counting and data exploration
   * [[Counting with HTseq and PCAs]] Lab Instructions
 * Papers:
