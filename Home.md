@@ -344,6 +344,11 @@ Scholarship requires thoughtfulness about the society in which our science takes
 * Rclone
 * A6 due
 * Test 3 assigned
+* Resources:
+  * [DESeq2 Paper](https://link.springer.com/article/10.1186/s13059-014-0550-8) Love et al 2014
+  * [DESeq2 Vignette](https://bioconductor.org/packages/release/bioc/vignettes/DESeq2/inst/doc/DESeq2.html)
+  * [DESeq2 Manual](https://bioconductor.org/packages/release/bioc/manuals/DESeq2/man/DESeq2.pdf)
+
 
 ###  Monday, November 16 - Day 26
 * No Lecture/Lab - Work on Test 3
