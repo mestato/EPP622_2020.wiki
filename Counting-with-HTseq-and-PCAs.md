@@ -189,7 +189,22 @@ print("total aligned: " + str(totalAligned))
 Use secure copy to transfer the files. 
 
 
-We're going to process some data with DESeq2 in R. 
+We're going to process some data with DESeq2 in R. Open R Studio, and do installs of anything you don't have:
+```
+if (!requireNamespace("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+
+BiocManager::install("DESeq2")
+library( "DESeq2" )
+```
+
+```
+install.packages("pheatmap")
+install.packages("RColorBrewer")
+library("pheatmap")
+library("RColorBrewer")
+```
+
 
 Resources:
 
