@@ -286,10 +286,3 @@ ggplot(pcaData, aes(PC1, PC2, color=time, shape=tree)) +
   ylab(paste0("PC2: ",percentVar[2],"% variance")) + 
   coord_fixed()
 ```
-
-
-
-
-9. Calculate the sample to sample distances and display with pheatmap.
-
-10. Build a PCA plot with samples colored by genotype and another with samples colored by timepoint.
