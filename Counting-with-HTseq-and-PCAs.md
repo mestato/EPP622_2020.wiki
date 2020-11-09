@@ -194,7 +194,10 @@ done
 
 ## Transfer the clean count files to your laptop
 
-Use secure copy to transfer the files. 
+Use secure copy to transfer the counts file and a sampleTable file. The sample table file is at:
+```
+/lustre/haven/proj/UTK0138/apricot_data/sampleTable.txt
+```
 
 
 We're going to process some data with DESeq2 in R. Open R Studio, and do installs of anything you don't have:
@@ -214,39 +217,78 @@ library("RColorBrewer")
 ```
 
 
-Resources:
-
-* [DESeq2 Vignette](https://bioconductor.org/packages/release/bioc/vignettes/DESeq2/inst/doc/DESeq2.html)
-* [DESeq2 Manual](https://bioconductor.org/packages/release/bioc/manuals/DESeq2/man/DESeq2.pdf)
-
-1. Download [the count file](https://github.com/statonlab/rnaseq_workshop/raw/master/EPP531_Stats_Lab/gene_count2.0.txt) and [the experimental design file](https://raw.githubusercontent.com/statonlab/rnaseq_workshop/master/EPP531_Stats_Lab/Peach_data_design.csv) (referred to as "colData" in vignette)
-
-  Put these in a folder that you know the path to. 
-
-2. In R Studio, set up a new R script. Set the working directory to the folder with the counts file.
-
-3. Install DESeq2 from bioconductor if you don't have the package.
+Set the working directory - this tells DESeq2 where to find input files and were to write output files. *You'll need to figure out your own directory on your laptop*
 ```
-if (!requireNamespace("BiocManager", quietly = TRUE))
-  install.packages("BiocManager")
-
-BiocManager::install("DESeq2")
-# Load DESeq2 package
-library( "DESeq2" )
+setwd("/Users/margaretstaton/Desktop/apricot")
 ```
 
-4. Install pheatmap and RColorBrewer if you don't have them
+Lets import our counts files:
+```
+sampleTable <- read.table("sampleTable.txt", header=TRUE, colClasses=c("character", "character", "factor","factor"))
+```
 
-5. Read in the count file and file with the experimental details. Be sure to assign the first column as the rownames and the first row as the columnnames.
+And make sure DESeq2 likes our formatting:
+```
+dds <- DESeqDataSetFromHTSeqCount(sampleTable = sampleTable, directory = '.', design = ~ time)
+```
 
-6. Use the DESeqDataSetFromMatrix function to create a DESeq2 data object. Lets use the experimental design `~Genotype + Timepoint`
+Prefiltering very lowly expressed reads, which will make everything else run faster
+```
+keep <- rowSums(counts(dds)) >= 10
+dds <- dds[keep,]
+```
 
-7. Do the differential expression analysis (we'll learn more about this tomorrow, right now we just want the software to accept all the data so we can explore the data a bit).
+Do the differential expression analysis (we'll learn more about this in the next lab, right now we just want the software to accept all the data so we can explore the data a bit).
+```
+dds <- DESeq(dds)
+res <- results(dds)
+res
+```
 
-8. Now we actually need to transform the data again. From the vignette:
+Check dispersion plot
+```
+plotDispEsts(dds)
+```
+
+
+Now we actually need to transform the data again. From the vignette:
 "In order to test for differential expression, we operate on raw counts and use discrete distributions as described in the previous section on differential expression. However for other downstream analyses – e.g. for visualization or clustering – it might be useful to work with transformed versions of the count data."
 
-The authors present two methods for this, we'll use the faster since our data is so big, vst. 
+Lets go with rlog.
+
+```
+rld <- rlog(dds, blind=FALSE)
+```
+
+Sample to sample distances
+```
+sampleDists <- dist(t(assay(rld)))
+sampleDistMatrix <- as.matrix(sampleDists)
+colors <- colorRampPalette( rev(brewer.pal(9, "Blues")) )(255)
+pheatmap(sampleDistMatrix,
+         clustering_distance_rows=sampleDists,
+         clustering_distance_cols=sampleDists,
+         col=colors)
+```
+PCA
+```
+plotPCA(rld, intgroup=c("tree", "time"))
+```
+
+Fix up the colors and shapes to be more easily understood by using ggplot2:
+```
+library("ggplot2")
+pcaData <- plotPCA(rld, intgroup=c("tree", "time"), returnData=TRUE)
+percentVar <- round(100 * attr(pcaData, "percentVar"))
+ggplot(pcaData, aes(PC1, PC2, color=time, shape=tree)) +
+  geom_point(size=3) +
+  xlab(paste0("PC1: ",percentVar[1],"% variance")) +
+  ylab(paste0("PC2: ",percentVar[2],"% variance")) + 
+  coord_fixed()
+```
+
+
+
 
 9. Calculate the sample to sample distances and display with pheatmap.
 
