@@ -186,7 +186,7 @@ print("total aligned: " + str(totalAligned))
 Okay now we are happy with it and can run all our files
 
 ```
-for f in *count.txt
+for f in *counts.txt
 do
 python htseq_cleanup.py $f
 done
