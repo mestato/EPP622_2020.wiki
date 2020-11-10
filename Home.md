@@ -333,6 +333,7 @@ Scholarship requires thoughtfulness about the society in which our science takes
   * [Recording](https://utk.instructuremedia.com/embed/4c2fba2c-8a7d-46a3-bfdf-5cda94c03782)
 * Lab: RNASeq III - Read counting and data exploration
   * [[Counting with HTseq and PCAs]] Lab Instructions
+  * [Lab Recording](https://utk.instructuremedia.com/embed/19d5bc9f-63bb-455b-9027-8f73f5b0605e)
 * Papers:
    * Li WV, Li JJ. [Modeling and analysis of RNA-seq data: a review from a statistical perspective.](https://link.springer.com/article/10.1007/s40484-018-0144-7) Quantitative Biology. 2018 Sep 1;6(3):195-209.
    * Maza E, Frasse P, Senin P, Bouzayen M, Zouine M. [Comparison of normalization methods for differential gene expression analysis in RNA-Seq experiments: a matter of relative size of studied transcriptomes.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3918003/) Communicative & integrative biology. 2013 Nov 9;6(6):e25849.
