@@ -346,7 +346,9 @@ Scholarship requires thoughtfulness about the society in which our science takes
 * RNASeq IV
   * [Slides](https://drive.google.com/file/d/1O5SNdCwfP4kdCwSgOxFvvXC7eLoi4ZHq/view?usp=sharing)
   * [Recording](https://utk.instructuremedia.com/embed/f5f42529-1f26-4bce-ba72-2fe17fe31cea)
-* Rclone
+* Labs
+  * [[Rclone]] Instructions
+  * [[DeSeq2]] Instructions
 * A6 due
 * Test 3 assigned
 * Resources:
