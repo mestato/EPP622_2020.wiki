@@ -349,6 +349,7 @@ Scholarship requires thoughtfulness about the society in which our science takes
 * Labs
   * [[Rclone]] Instructions
   * [[DeSeq2]] Instructions
+  * [Recording of lab](https://utk.instructuremedia.com/embed/b8096141-1336-43ea-bb7a-e27bcd841a63)
 * A6 due
 * Test 3 coming tomorrow - [[here's the draft to start looking at]]
 * Resources:
