@@ -350,7 +350,7 @@ Scholarship requires thoughtfulness about the society in which our science takes
   * [[Rclone]] Instructions
   * [[DeSeq2]] Instructions
 * A6 due
-* Test 3 assigned
+* Test 3 coming tomorrow - [[here's the draft to start looking at]]
 * Resources:
   * [DESeq2 Paper](https://link.springer.com/article/10.1186/s13059-014-0550-8) Love et al 2014
   * [DESeq2 Vignette](https://bioconductor.org/packages/release/bioc/vignettes/DESeq2/inst/doc/DESeq2.html)
