@@ -103,14 +103,45 @@ If you are satisfied with all the settings type `y` and there you go, you are al
 
 Then I type the following command to list directories in the top level of my drive - 
 ```
-rclone lsd beant:
+./rclone-v1.53.2-linux-amd64/rclone lsd mstaton1_gdrive:
 ```
 **NOTE** - I typed `mstaton1_gdrive` because I named my remote `mstaton1_gdrive`. You would wanna use whatever you typed and same for the next commands.<br/>
 
+**NOTE** - This won't work without the : at the end
 
-To copy a local directory to a drive directory called backup
+**NOTE** - Use `ls` to list everything, `lsd` to list only directories
+
+Check directories of a specific folder:
+
 ```
-rclone copy /home/source beant:backup
+./rclone-v1.53.2-linux-amd64/rclone lsd mstaton1_gdrive:STATON_SERVER_BACKUPS
+```
+
+## Copy over files
+
+Lets copy our apricot counts data as an example:
+```
+ cd /lustre/haven/proj/UTK0138/yourusername/apricot_rnaseq/analysis
+```
+
+Make a remote directory on google drive (you could also do this through your web browser):
+```
+/nics/d/home/mstaton1/rclone-v1.53.2-linux-amd64/rclone mkdir mstaton1_gdrive:EPP622_apricot
+```
+
+We can make sure it got created:
+```
+/nics/d/home/mstaton1/rclone-v1.53.2-linux-amd64/rclone lsd mstaton1_gdrive:
+```
+
+Now copy our counts. Its easiest to copy either single files or whole directories, copying files using wildcards is more difficult (but you can search online for how to do it)
+```
+/nics/d/home/mstaton1/rclone-v1.53.2-linux-amd64/rclone copy 3_htseq mstaton1_gdrive:EPP622_apricot
+```
+
+Now you can check what transferred through the gdrive browser interface or from the command line:
+```
+/nics/d/home/mstaton1/rclone-v1.53.2-linux-amd64/rclone ls mstaton1_gdrive:EPP622_apricot
 ```
 
 
