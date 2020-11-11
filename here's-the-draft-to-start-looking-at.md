@@ -38,11 +38,7 @@ Add this to your report.
 
 
 
-
-
-
-
-
+***
 
 
 Question 2. R/Stats/RNASeq
@@ -72,6 +68,9 @@ You will almost certainly need to add more time to your queue, I’ll test soon 
 Extra Credit:
 Maybe try EdgeR?
 
+
+***
+
+
 Python
-————
 ???
