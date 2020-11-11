@@ -22,17 +22,17 @@ File to Turn in:
 Turn in a report with 
 Documentation of your code to run all steps.
 A table of the results for the 6 input files, including, for each of the 6 files,
-# number of overall reads mapped per library
-# number of unique reads mapped per library
-# number of multimapped reads per library
+*  number of overall reads mapped per library
+* number of unique reads mapped per library
+* number of multimapped reads per library
 
 Extra Credit: Compare the PCA and number of differentially expressed genes for each of the two techniques. 
 
 Turn the STAR mapping results into counts using htseq_count, then analyze in R using DESeq2.
 Use tximport (see instructions in DESeq2 manual) to take the salmon mapping results, aggregate transcripts to genes, and then follow the same steps for DESeq2 analysis.
 Compare STAR vs salmon results for the:
-# PCA plots
-# number of genes that are DE
+* PCA plots
+* number of genes that are DE
 
 Add this to your report.
 
@@ -58,13 +58,13 @@ We’re going to shift to using larger data sets of 10 million reads that will b
 5. Perform DE analysis in R. Set up a glm that includes both time point and genotype.
 
 Turn in a report with 
-# Documentation of your code to run all steps.
-# A table of the results including: 
-  # Distance plot
-  # PCA plot
-  # Number of genes responding to genotype
-  # Number of genes responding to time point
-  # Number of genes responding to the interaction of the two
+* Documentation of your code to run all steps.
+* A table of the results including: 
+  * Distance plot
+  * PCA plot
+  * Number of genes responding to genotype
+  * Number of genes responding to time point
+  * Number of genes responding to the interaction of the two
 
 Qsub: 
 You will almost certainly need to add more time to your queue, I’ll test soon and give guidelines.
