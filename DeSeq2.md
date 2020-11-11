@@ -5,6 +5,7 @@ Use secure copy to transfer the counts file and a sampleTable file. The sample t
 /lustre/haven/proj/UTK0138/apricot_data/sampleTable.txt
 ```
 
+## Installs and load libraries
 
 We're going to process some data with DESeq2 in R. Open R Studio, and do installs of anything you don't have:
 ```
@@ -30,6 +31,8 @@ Set the working directory - this tells DESeq2 where to find input files and were
 setwd("/Users/margaretstaton/Desktop/apricot")
 ```
 
+## Import data 
+
 Lets import our counts files:
 ```
 sampleTable <- read.table("sampleTable.txt", header=TRUE, colClasses=c("character", "character", "factor","factor"))
@@ -46,6 +49,8 @@ keep <- rowSums(counts(dds)) >= 10
 dds <- dds[keep,]
 ```
 
+## Data exploration
+
 Do the differential expression analysis (we'll learn more about this in the next lab, right now we just want the software to accept all the data so we can explore the data a bit).
 ```
 dds <- DESeq(dds)
@@ -57,7 +62,6 @@ Check dispersion plot
 ```
 plotDispEsts(dds)
 ```
-
 
 Now we actually need to transform the data again. From the vignette:
 "In order to test for differential expression, we operate on raw counts and use discrete distributions as described in the previous section on differential expression. However for other downstream analyses – e.g. for visualization or clustering – it might be useful to work with transformed versions of the count data."
@@ -78,7 +82,7 @@ pheatmap(sampleDistMatrix,
          clustering_distance_cols=sampleDists,
          col=colors)
 ```
-PCA
+Generate a PCA
 ```
 plotPCA(rld, intgroup=c("tree", "time"))
 ```
@@ -94,6 +98,7 @@ ggplot(pcaData, aes(PC1, PC2, color=time, shape=tree)) +
   coord_fixed()
 ```
 
+## Look at significant genes
 
 Lets go back to investigating our results
 ```
@@ -116,7 +121,7 @@ To see the 10 most significant genes, we can do a head and request 10 lines:
 ```
 head(res_sig, n=10)
 ```
-## Adding gene annotation
+## Add gene annotation
 
 You can add gene annotation to your data frame, making it easier to see what each gene is. You'll need to download the annotation file:
 
