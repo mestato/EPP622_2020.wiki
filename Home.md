@@ -360,6 +360,9 @@ Scholarship requires thoughtfulness about the society in which our science takes
 
 ###  Monday, November 16 - Day 26
 * No Lecture/Lab - Work on Test 3
+* [Course review open!](https://utk.campuslabs.com/eval-home/)
+* Test 2 Answers
+  * Meg's Answers - [Q1](https://github.com/mestato/EPP622_2020/blob/master/MES_q1_fasta_stats.py), [Q2b](https://github.com/mestato/EPP622_2020/blob/master/MES_q2b_check_file_type.py)
 
 ###  Wednesday, November 18 - Day 27
 * No Lecture/Lab - Work on Test 3
