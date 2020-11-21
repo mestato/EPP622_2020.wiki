@@ -110,7 +110,7 @@ do
         --readFilesIn $f \
         --runThreadN 2 \
         --outFileNamePrefix $samplename \
-        --outSAMtype BAM SortedByCoordinate "
+        --outSAMtype BAM SortedByCoordinate
 done
 ```
 Once you are happy with the output, add the queue directives at the top and remove the echo.
