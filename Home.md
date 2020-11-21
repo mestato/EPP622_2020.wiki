@@ -363,6 +363,7 @@ Scholarship requires thoughtfulness about the society in which our science takes
 * [Course review open!](https://utk.campuslabs.com/eval-home/)
 * Test 2 Answers
   * Meg's Answers - [Q1](https://github.com/mestato/EPP622_2020/blob/master/MES_q1_fasta_stats.py), [Q2b](https://github.com/mestato/EPP622_2020/blob/master/MES_q2b_check_file_type.py)
+  * Beant's answers - [Q1](https://github.com/mestato/EPP622_2020/blob/master/BK_test_2_q1.py), [Q2a](https://github.com/mestato/EPP622_2020/blob/master/BK_test_2_q2a.py), [Q2b](https://github.com/mestato/EPP622_2020/blob/master/BK_test_2_q2b.py)
 * [Help Session Recording](https://utk.instructuremedia.com/embed/50dc08a4-9bac-454d-96ca-b4a6978d240e)
 
 ###  Wednesday, November 18 - Day 27
