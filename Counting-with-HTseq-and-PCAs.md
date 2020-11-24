@@ -52,7 +52,7 @@ Create an htseq.sh file:
 for f in ../2_mapping_STAR/*bam
 do
     samplename=$(basename $f | sed 's/Aligned.sortedByCoord.out.bam//g')
-    echo $base
+    echo $samplename
     htseq-count \
     --format=bam \
     --order=pos \
