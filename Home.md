@@ -17,12 +17,12 @@ ssh username@duo.acf.tennessee.edu
 
 Get an interactive node with only 2Gb of RAM
 ```
-qsub -I -A ACF-UTK0138 -q debug -l walltime=1:00:00,nodes=1:ppn=1,advres=epp622.13776065
+qsub -I -A ACF-UTK0138 -q debug -l walltime=1:00:00,nodes=1:ppn=1,advres=epp622.13776185
 ```
 
 Get an interactive node with 4Gb of RAM
 ```
-qsub -I -A ACF-UTK0138 -q debug -l walltime=1:00:00,nodes=1:ppn=2,advres=epp622.13776065
+qsub -I -A ACF-UTK0138 -q debug -l walltime=1:00:00,nodes=1:ppn=2,advres=epp622.13776185
 ```
 
 or if the reservation isn't working or is full
