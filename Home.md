@@ -376,3 +376,9 @@ Scholarship requires thoughtfulness about the society in which our science takes
 * No Class Day
 * Test 3 due
 * Final Survey for Course through SAIS
+
+### Test 3 answers
+
+* [[Test 3 - Question 1]]
+* [[Test 3 - Question 2]]
+* [[Test 3 - Question 3]]
