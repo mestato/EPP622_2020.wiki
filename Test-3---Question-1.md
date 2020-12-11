@@ -106,3 +106,28 @@ quant \
 -p 2 \
 -o ${samplename}_transcripts_quant
 ```
+
+Salmon doesn't give a direct, easy to find count of uniquely mapped and multi mapped reads. So first, get total mapped reads from the file lib_format_counts.json. It'll be a line like this:
+```
+    "num_assigned_fragments": 539298,
+```
+Next find the number of uniquely mapped fragments. Get it by adding up the first number on each line in the file `./aux_info/ambig_info.tsv`. Python code for this:
+```
+import sys
+import re
+
+file = sys.argv[1]
+fileH = open(file, "r")
+
+total_uniq = 0
+
+for line in fileH:
+	m = re.search("^\d+", line)
+	if m:
+		uniq_cnt = m.group()
+		total_uniq += int(uniq_cnt)
+
+print("Total uniq " + str(total_uniq))
+```
+
+Subtract the unique count from the total count to get the multimapped count.
