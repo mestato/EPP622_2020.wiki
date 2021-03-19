@@ -103,7 +103,7 @@ In map.sh, first build the for loop
 ```
 for f in  ../1_trimming/*.trimmed.fq
 do
-        samplename=$(echo basename $f | sed 's/.trimmed.fq//')
+        samplename=$(basename $f | sed 's/.trimmed.fq//')
         echo $samplename
         echo "/lustre/haven/proj/UTK0138/software/STAR-2.7.6a/bin/Linux_x86_64/STAR \
         --genomeDir ../../raw_data/STAR_idx \
